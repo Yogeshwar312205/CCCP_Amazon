@@ -22,7 +22,20 @@ app.set('trust proxy', 1);
 
 // Security and utility middlewares
 app.use(helmet());
-app.use(cors({ origin: '*' }));
+
+// CORS configuration - restrict origins to environment-specified allowlist
+const corsOrigins = env.CORS_ORIGIN 
+  ? env.CORS_ORIGIN.split(',').map(origin => origin.trim())
+  : [];
+
+if (corsOrigins.length === 0) {
+  logger.warn('CORS_ORIGIN not configured. CORS will reject all cross-origin requests.');
+}
+
+app.use(cors({ 
+  origin: corsOrigins.length > 0 ? corsOrigins : false,
+  credentials: true 
+}));
 app.use(globalLimiter);
 app.use(express.json());
 app.use(express.urlencoded({ extended: true }));

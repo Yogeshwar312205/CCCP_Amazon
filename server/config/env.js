@@ -17,6 +17,7 @@ const envSchema = z.object({
   RATE_LIMIT_WINDOW_MS: z.string().default('900000'),
   RATE_LIMIT_MAX: z.string().default('1000'),
   ENABLE_RATE_LIMIT: z.string().default('false'),
+  CORS_ORIGIN: z.string().optional(),
 });
 
 const parseEnv = () => {

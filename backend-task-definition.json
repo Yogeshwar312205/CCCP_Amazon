@@ -1,0 +1,83 @@
+{
+  "family": "CCCP-Amazon-Backend",
+  "taskRoleArn": "arn:aws:iam::463605761271:role/CCCP-Amazon-ECS-TaskExecutionRole",
+  "executionRoleArn": "arn:aws:iam::463605761271:role/CCCP-Amazon-ECS-TaskExecutionRole",
+  "networkMode": "awsvpc",
+  "cpu": "256",
+  "memory": "512",
+  "requiresCompatibilities": [
+    "FARGATE"
+  ],
+  "runtimePlatform": {
+    "cpuArchitecture": "X86_64",
+    "operatingSystemFamily": "LINUX"
+  },
+  "containerDefinitions": [
+    {
+      "name": "server",
+      "image": "463605761271.dkr.ecr.ap-south-1.amazonaws.com/cccp-amazon-server:latest",
+      "cpu": 0,
+      "essential": true,
+      "portMappings": [
+        {
+          "containerPort": 5000,
+          "hostPort": 5000,
+          "protocol": "tcp",
+          "name": "server-5000-tcp",
+          "appProtocol": "http"
+        }
+      ],
+      "environment": [
+        {
+          "name": "NODE_ENV",
+          "value": "production"
+        },
+        {
+          "name": "PORT",
+          "value": "5000"
+        },
+        {
+          "name": "DB_HOST",
+          "value": "cccp-amazon-mysql.cx2oka4gy0af.ap-south-1.rds.amazonaws.com"
+        },
+        {
+          "name": "DB_PORT",
+          "value": "3306"
+        },
+        {
+          "name": "DB_USER",
+          "value": "cccp_admin"
+        },
+        {
+          "name": "DB_PASSWORD",
+          "value": "abcd1234"
+        },
+        {
+          "name": "DB_NAME",
+          "value": "cccp_amazon"
+        },
+        {
+          "name": "JWT_SECRET",
+          "value": "cccp_amazon_production_jwt_super_secret_token_key_2026"
+        },
+        {
+          "name": "JWT_EXPIRES_IN",
+          "value": "24h"
+        },
+        {
+          "name": "CORS_ORIGIN",
+          "value": "http://CCCP-Amazon-ALB-775750234.ap-south-1.elb.amazonaws.com"
+        }
+      ],
+      "logConfiguration": {
+        "logDriver": "awslogs",
+        "options": {
+          "awslogs-group": "/ecs/cccp-amazon-server",
+          "awslogs-create-group": "true",
+          "awslogs-region": "ap-south-1",
+          "awslogs-stream-prefix": "ecs"
+        }
+      }
+    }
+  ]
+}

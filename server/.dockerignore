@@ -1,17 +1,61 @@
-@"
+# Node modules
 node_modules/
 npm-debug.log*
-logs/
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Environment files
 .env
 .env.*
-*.env
+!.env.production.example
+
+# Git repository
 .git/
 .gitignore
+
+# Testing
 coverage/
-.nyc_output/
-.cache/
+*.test.js
+*.spec.js
+__tests__/
+
+# Logs
+logs/
+*.log
+
+# Uploads and temporary files
 uploads/
-*.tmp
-*.temp
-*.bak
-"@ | Set-Content server/.dockerignore
+temp/
+tmp/
+
+# Documentation
+*.md
+!README.md
+
+# IDE and editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Build artifacts
+dist/
+build/
+
+# CI/CD files
+.github/
+.gitlab-ci.yml
+azure-pipelines.yml
+buildspec.yml
+
+# Terraform
+*.tf
+*.tfvars
+.terraform/
+terraform.tfstate*
