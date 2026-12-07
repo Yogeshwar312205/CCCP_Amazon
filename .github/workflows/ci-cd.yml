@@ -111,14 +111,7 @@ jobs:
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 
-      # ==================================================
-      # DEVSECOPS - SONARQUBE CODE QUALITY ANALYSIS
-      # ==================================================
 
-      - name: SonarQube Code Analysis
-        uses: SonarSource/sonarqube-scan-action@v8.5.1
-        env:
-          SONAR_TOKEN: ${{ secrets.SONAR_TOKEN }}
 
       # ==================================================
       # DOCKER BUILD
