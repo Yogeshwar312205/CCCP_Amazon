@@ -55,7 +55,7 @@ POST /api/v1/products/:productId/reviews
 ```
 GET  /api/v1/products/:productId/questions
 POST /api/v1/products/:productId/questions
-POST /api/v1/questions/:id/answers
+POST /api/v1/questions/:id/answers 
 ```
 
 **Tested**: ✅ Returns `{"success": true, "message": "Product questions retrieved"}`
@@ -74,7 +74,7 @@ router.use('/:productId/reviews', reviewRoutes);
 router.use('/:productId/questions', questionRoutes);
 ```
 
-**Status**: ✅ Perfect implementation with `mergeParams: true`
+**Status**: ✅ perfect implementation with `mergeParams: true`
 
 ---
 
