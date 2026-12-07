@@ -1,0 +1,24 @@
+# Terraform bootstrap .gitignore
+# Keep bootstrap state files secure and local
+
+# Terraform state files
+*.tfstate
+*.tfstate.*
+
+# Terraform directories
+.terraform/
+.terraform.lock.hcl
+
+# Backup files
+*.backup
+
+# Plan files
+*.tfplan
+
+# Variables files
+*.tfvars
+*.tfvars.json
+
+# Crash logs
+crash.log
+crash.*.log

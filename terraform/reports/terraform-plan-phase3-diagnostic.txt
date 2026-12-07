@@ -1,0 +1,1877 @@
+Output:
+aws_iam_openid_connect_provider.github: Preparing import... [id=arn:aws:iam::463605761271:oidc-provider/token.actions.githubusercontent.com]
+aws_iam_role.ecs_task_execution: Preparing import... [id=CCCP-Amazon-ECS-TaskExecutionRole]
+aws_vpc.main: Preparing import... [id=vpc-0917e9782a133e9df]
+aws_ecr_repository.backend: Preparing import... [id=cccp-amazon-server]
+aws_cloudwatch_log_group.backend: Preparing import... [id=/ecs/cccp-amazon-server]
+aws_ecr_repository.frontend: Preparing import... [id=cccp-amazon-client]
+data.aws_region.current: Reading...
+data.aws_vpc_endpoint_service.s3: Reading...
+aws_ecr_repository.frontend: Refreshing state... [id=cccp-amazon-client]
+aws_vpc.main: Refreshing state... [id=vpc-0917e9782a133e9df]
+data.aws_caller_identity.current: Reading...
+aws_ecr_repository.backend: Refreshing state... [id=cccp-amazon-server]
+aws_cloudwatch_log_group.backend: Refreshing state... [id=/ecs/cccp-amazon-server]
+data.aws_iam_policy.admin_access: Reading...
+aws_iam_openid_connect_provider.github: Refreshing state... [id=arn:aws:iam::463605761271:oidc-provider/token.actions.githubusercontent.com]
+data.aws_region.current: Read complete after 0s [id=ap-south-1]
+aws_iam_role.ecs_task_execution: Refreshing state... [id=CCCP-Amazon-ECS-TaskExecutionRole]
+aws_cloudwatch_log_group.frontend: Preparing import... [id=/ecs/cccp-amazon-client]
+aws_cloudwatch_log_group.frontend: Refreshing state... [id=/ecs/cccp-amazon-client]
+data.aws_caller_identity.current: Read complete after 0s [id=463605761271]
+data.aws_availability_zones.available: Reading...
+data.aws_availability_zones.available: Read complete after 0s [id=ap-south-1]
+aws_ecs_cluster.main: Preparing import... [id=CCCP-Amazon-Cluster]
+aws_ecs_cluster.main: Refreshing state... [id=arn:aws:ecs:ap-south-1:463605761271:cluster/CCCP-Amazon-Cluster]
+data.aws_iam_policy.ecs_task_execution_role_policy: Reading...
+aws_ecs_cluster_capacity_providers.main: Preparing import... [id=CCCP-Amazon-Cluster]
+aws_ecs_cluster_capacity_providers.main: Refreshing state... [id=CCCP-Amazon-Cluster]
+data.aws_vpc_endpoint_service.s3: Read complete after 1s [id=157916904]
+aws_route_table.private_2: Preparing import... [id=rtb-06ea7d098c83887d1]
+aws_lb_target_group.frontend: Preparing import... [id=arn:aws:elasticloadbalancing:ap-south-1:463605761271:targetgroup/CCCP-Amazon-Frontend-TG/2087634b8d132504]
+aws_subnet.private_2: Preparing import... [id=subnet-01d11e8635473215c]
+aws_route_table.private_1: Preparing import... [id=rtb-0fb72b61ca5b909f6]
+aws_subnet.public_2: Preparing import... [id=subnet-01bbd4a84d9636351]
+aws_subnet.public_1: Preparing import... [id=subnet-0edf212ff0ecede80]
+aws_route_table.private_2: Refreshing state... [id=rtb-06ea7d098c83887d1]
+aws_lb_target_group.frontend: Refreshing state... [id=arn:aws:elasticloadbalancing:ap-south-1:463605761271:targetgroup/CCCP-Amazon-Frontend-TG/2087634b8d132504]
+aws_route_table.private_1: Refreshing state... [id=rtb-0fb72b61ca5b909f6]
+aws_subnet.private_2: Refreshing state... [id=subnet-01d11e8635473215c]
+aws_subnet.public_2: Refreshing state... [id=subnet-01bbd4a84d9636351]
+aws_subnet.public_1: Refreshing state... [id=subnet-0edf212ff0ecede80]
+aws_internet_gateway.main: Preparing import... [id=igw-0a6d08b9ad1bf91a1]
+aws_security_group.alb: Preparing import... [id=sg-0afb251298ff5b3bf]
+aws_internet_gateway.main: Refreshing state... [id=igw-0a6d08b9ad1bf91a1]
+aws_security_group.alb: Refreshing state... [id=sg-0afb251298ff5b3bf]
+aws_lb_target_group.backend: Preparing import... [id=arn:aws:elasticloadbalancing:ap-south-1:463605761271:targetgroup/CCCP-Amazon-Backend-TG/d32463bbbf40a6f1]
+aws_subnet.private_1: Preparing import... [id=subnet-038a7dc18476ef1f3]
+aws_subnet.private_1: Refreshing state... [id=subnet-038a7dc18476ef1f3]
+aws_lb_target_group.backend: Refreshing state... [id=arn:aws:elasticloadbalancing:ap-south-1:463605761271:targetgroup/CCCP-Amazon-Backend-TG/d32463bbbf40a6f1]
+aws_security_group.ecs: Preparing import... [id=sg-02d3fa43801dbce95]
+aws_security_group.ecs: Refreshing state... [id=sg-02d3fa43801dbce95]
+aws_route_table.public: Preparing import... [id=rtb-003fd08f83e9480f6]
+aws_route_table.public: Refreshing state... [id=rtb-003fd08f83e9480f6]
+aws_security_group.rds: Preparing import... [id=sg-00ff9c29d6730199b]
+aws_security_group.rds: Refreshing state... [id=sg-00ff9c29d6730199b]
+aws_vpc_endpoint.s3: Preparing import... [id=vpce-0abbbe58c2b1995ab]
+aws_iam_role.github_actions: Preparing import... [id=CCCP-Amazon-GitHubActions-Role]
+aws_vpc_endpoint.s3: Refreshing state... [id=vpce-0abbbe58c2b1995ab]
+aws_iam_role.github_actions: Refreshing state... [id=CCCP-Amazon-GitHubActions-Role]
+aws_route_table_association.private_2: Preparing import... [id=subnet-01d11e8635473215c/rtb-06ea7d098c83887d1]
+aws_route_table_association.private_2: Refreshing state... [id=rtbassoc-04012abcec3ee3cb5]
+aws_db_subnet_group.main: Preparing import... [id=cccp-amazon-private-db-subnet-group]
+aws_route_table_association.private_1: Preparing import... [id=subnet-038a7dc18476ef1f3/rtb-0fb72b61ca5b909f6]
+aws_db_subnet_group.main: Refreshing state... [id=cccp-amazon-private-db-subnet-group]
+data.aws_iam_policy.admin_access: Read complete after 2s [id=arn:aws:iam::aws:policy/AdministratorAccess]
+aws_lb.main: Preparing import... [id=arn:aws:elasticloadbalancing:ap-south-1:463605761271:loadbalancer/app/CCCP-Amazon-ALB/58852597e80a73bc]
+aws_lb.main: Refreshing state... [id=arn:aws:elasticloadbalancing:ap-south-1:463605761271:loadbalancer/app/CCCP-Amazon-ALB/58852597e80a73bc]
+aws_route_table_association.private_1: Refreshing state... [id=rtbassoc-003382e7bcae24539]
+aws_route_table_association.public_1: Preparing import... [id=subnet-0edf212ff0ecede80/rtb-003fd08f83e9480f6]
+aws_route_table_association.public_2: Preparing import... [id=subnet-01bbd4a84d9636351/rtb-003fd08f83e9480f6]
+aws_route_table_association.public_1: Refreshing state... [id=rtbassoc-0361ab05edac52952]
+aws_route_table_association.public_2: Refreshing state... [id=rtbassoc-0577735b521d2353d]
+data.aws_iam_policy.ecs_task_execution_role_policy: Read complete after 2s [id=arn:aws:iam::aws:policy/service-role/AmazonECSTaskExecutionRolePolicy]
+aws_iam_role_policy_attachment.ecs_task_execution: Preparing import... [id=CCCP-Amazon-ECS-TaskExecutionRole/arn:aws:iam::aws:policy/service-role/AmazonECSTaskExecutionRolePolicy]
+aws_iam_role_policy_attachment.ecs_task_execution: Refreshing state... [id=CCCP-Amazon-ECS-TaskExecutionRole-arn:aws:iam::aws:policy/service-role/AmazonECSTaskExecutionRolePolicy]
+aws_lb_listener.http: Preparing import... [id=arn:aws:elasticloadbalancing:ap-south-1:463605761271:listener/app/CCCP-Amazon-ALB/58852597e80a73bc/41d9d84ec0cc5016]
+aws_lb_listener.http: Refreshing state... [id=arn:aws:elasticloadbalancing:ap-south-1:463605761271:listener/app/CCCP-Amazon-ALB/58852597e80a73bc/41d9d84ec0cc5016]
+aws_db_instance.main: Preparing import... [id=cccp-amazon-mysql]
+aws_db_instance.main: Refreshing state... [id=cccp-amazon-mysql]
+aws_ecs_service.frontend: Preparing import... [id=CCCP-Amazon-Cluster/CCCP-Amazon-Frontend-service]
+aws_lb_listener_rule.api: Preparing import... [id=arn:aws:elasticloadbalancing:ap-south-1:463605761271:listener-rule/app/CCCP-Amazon-ALB/58852597e80a73bc/41d9d84ec0cc5016/960768855b2e9593]
+aws_ecs_service.backend: Preparing import... [id=CCCP-Amazon-Cluster/CCCP-Amazon-Backend-service-qd0nfiny]
+aws_lb_listener_rule.uploads: Preparing import... [id=arn:aws:elasticloadbalancing:ap-south-1:463605761271:listener-rule/app/CCCP-Amazon-ALB/58852597e80a73bc/41d9d84ec0cc5016/671c5f9feabd64f4]
+aws_ecs_service.frontend: Refreshing state... [id=CCCP-Amazon-Frontend-service]
+aws_lb_listener_rule.api: Refreshing state... [id=arn:aws:elasticloadbalancing:ap-south-1:463605761271:listener-rule/app/CCCP-Amazon-ALB/58852597e80a73bc/41d9d84ec0cc5016/960768855b2e9593]
+aws_lb_listener_rule.uploads: Refreshing state... [id=arn:aws:elasticloadbalancing:ap-south-1:463605761271:listener-rule/app/CCCP-Amazon-ALB/58852597e80a73bc/41d9d84ec0cc5016/671c5f9feabd64f4]
+aws_ecs_service.backend: Refreshing state... [id=CCCP-Amazon-Backend-service-qd0nfiny]
+aws_iam_role_policy_attachment.github_actions_admin: Preparing import... [id=CCCP-Amazon-GitHubActions-Role/arn:aws:iam::aws:policy/AdministratorAccess]
+aws_iam_role_policy_attachment.github_actions_admin: Refreshing state... [id=CCCP-Amazon-GitHubActions-Role-arn:aws:iam::aws:policy/AdministratorAccess]
+Terraform used the selected providers to generate the
+following execution plan. Resource actions are indicated
+with the following symbols:
+  + create
+  ~ update in-place
+Terraform will perform the following actions:
+  # aws_cloudwatch_log_group.backend will be updated in-place
+  # (imported from "/ecs/cccp-amazon-server")
+  ~ resource "aws_cloudwatch_log_group" "backend" {
+        arn               = "arn:aws:logs:ap-south-1:463605761271:log-group:/ecs/cccp-amazon-server"
+        id                = "/ecs/cccp-amazon-server"
+        kms_key_id        = null
+        log_group_class   = "STANDARD"
+        name              = "/ecs/cccp-amazon-server"
+        name_prefix       = null
+      ~ retention_in_days = 0 -> 7
+        skip_destroy      = false
+      ~ tags              = {
+          + "Application" = "Backend"
+          + "Environment" = "production"
+          + "ManagedBy"   = "Terraform"
+          + "Name"        = "/ecs/cccp-amazon-server"
+          + "Owner"       = "DevOps-Team"
+          + "Project"     = "CCCP-Amazon"
+          + "Terraform"   = "true"
+        }
+      ~ tags_all          = {
+          + "Application" = "Backend"
+          + "Environment" = "production"
+          + "ManagedBy"   = "Terraform"
+          + "Name"        = "/ecs/cccp-amazon-server"
+          + "Owner"       = "DevOps-Team"
+          + "Project"     = "CCCP-Amazon"
+          + "Terraform"   = "true"
+        }
+    }
+  # aws_cloudwatch_log_group.frontend will be updated in-place
+  # (imported from "/ecs/cccp-amazon-client")
+  ~ resource "aws_cloudwatch_log_group" "frontend" {
+        arn               = "arn:aws:logs:ap-south-1:463605761271:log-group:/ecs/cccp-amazon-client"
+        id                = "/ecs/cccp-amazon-client"
+        kms_key_id        = null
+        log_group_class   = "STANDARD"
+        name              = "/ecs/cccp-amazon-client"
+        name_prefix       = null
+      ~ retention_in_days = 0 -> 7
+        skip_destroy      = false
+      ~ tags              = {
+          + "Application" = "Frontend"
+          + "Environment" = "production"
+          + "ManagedBy"   = "Terraform"
+          + "Name"        = "/ecs/cccp-amazon-client"
+          + "Owner"       = "DevOps-Team"
+          + "Project"     = "CCCP-Amazon"
+          + "Terraform"   = "true"
+        }
+      ~ tags_all          = {
+          + "Application" = "Frontend"
+          + "Environment" = "production"
+          + "ManagedBy"   = "Terraform"
+          + "Name"        = "/ecs/cccp-amazon-client"
+          + "Owner"       = "DevOps-Team"
+          + "Project"     = "CCCP-Amazon"
+          + "Terraform"   = "true"
+        }
+    }
+  # aws_db_instance.main will be updated in-place
+  # (imported from "cccp-amazon-mysql")
+  ~ resource "aws_db_instance" "main" {
+        address                               = "cccp-amazon-mysql.cx2oka4gy0af.ap-south-1.rds.amazonaws.com"
+        allocated_storage                     = 20
+      + apply_immediately                     = false
+        arn                                   = "arn:aws:rds:ap-south-1:463605761271:db:cccp-amazon-mysql"
+        auto_minor_version_upgrade            = true
+        availability_zone                     = "ap-south-1a"
+        backup_retention_period               = 1
+        backup_target                         = "region"
+        backup_window                         = "21:57-22:27"
+        ca_cert_identifier                    = "rds-ca-rsa2048-g1"
+        character_set_name                    = null
+        copy_tags_to_snapshot                 = true
+        custom_iam_instance_profile           = null
+        customer_owned_ip_enabled             = false
+        database_insights_mode                = "standard"
+        db_name                               = "cccp_amazon"
+        db_subnet_group_name                  = "cccp-amazon-private-db-subnet-group"
+        dedicated_log_volume                  = false
+        delete_automated_backups              = true
+      ~ deletion_protection                   = false -> true
+        domain                                = null
+        domain_auth_secret_arn                = null
+        domain_dns_ips                        = []
+        domain_fqdn                           = null
+        domain_iam_role_name                  = null
+        domain_ou                             = null
+        enabled_cloudwatch_logs_exports       = []
+        endpoint                              = "cccp-amazon-mysql.cx2oka4gy0af.ap-south-1.rds.amazonaws.com:3306"
+        engine                                = "mysql"
+        engine_lifecycle_support              = "open-source-rds-extended-support-disabled"
+        engine_version                        = "8.4.9"
+        engine_version_actual                 = "8.4.9"
+        hosted_zone_id                        = "Z2VFMSZA74J7XZ"
+        iam_database_authentication_enabled   = false
+        id                                    = "db-2KKK5JG62UVE2ZP54YJHFZYVNA"
+        identifier                            = "cccp-amazon-mysql"
+        identifier_prefix                     = null
+        instance_class                        = "db.t4g.micro"
+        iops                                  = 0
+        kms_key_id                            = "arn:aws:kms:ap-south-1:463605761271:key/6f519615-33d6-4191-8c47-28e0d2eb0af9"
+        latest_restorable_time                = "2026-12-03T19:30:23Z"
+        license_model                         = "general-public-license"
+        listener_endpoint                     = []
+        maintenance_window                    = "tue:09:19-tue:09:49"
+        master_user_secret                    = []
+        max_allocated_storage                 = 1000
+        monitoring_interval                   = 0
+        monitoring_role_arn                   = null
+        multi_az                              = false
+        nchar_character_set_name              = null
+        network_type                          = "IPV4"
+        option_group_name                     = "default:mysql-8-4"
+        parameter_group_name                  = "default.mysql8.4"
+        password_wo                           = (write-only attribute)
+        performance_insights_enabled          = false
+        performance_insights_kms_key_id       = null
+        performance_insights_retention_period = 0
+        port                                  = 3306
+        publicly_accessible                   = false
+        replica_mode                          = null
+        replicas                              = []
+        replicate_source_db                   = null
+        resource_id                           = "db-2KKK5JG62UVE2ZP54YJHFZYVNA"
+      ~ skip_final_snapshot                   = true -> false
+        status                                = "stopped"
+        storage_encrypted                     = true
+        storage_throughput                    = 0
+        storage_type                          = "gp2"
+      ~ tags                                  = {
+          + "Environment" = "production"
+          + "ManagedBy"   = "Terraform"
+          + "Name"        = "cccp-amazon-mysql"
+          + "Owner"       = "DevOps-Team"
+          + "Project"     = "CCCP-Amazon"
+          + "Terraform"   = "true"
+        }
+      ~ tags_all                              = {
+          + "Environment" = "production"
+          + "ManagedBy"   = "Terraform"
+          + "Name"        = "cccp-amazon-mysql"
+          + "Owner"       = "DevOps-Team"
+          + "Project"     = "CCCP-Amazon"
+          + "Terraform"   = "true"
+        }
+        timezone                              = null
+      # Warning: this attribute value will be marked as sensitive and will not
+      # display in UI output after applying this change. The value is unchanged.
+      ~ username                              = (sensitive value)
+        vpc_security_group_ids                = [
+            "sg-00ff9c29d6730199b",
+        ]
+    }
+  # aws_db_subnet_group.main will be updated in-place
+  # (imported from "cccp-amazon-private-db-subnet-group")
+  ~ resource "aws_db_subnet_group" "main" {
+        arn                     = "arn:aws:rds:ap-south-1:463605761271:subgrp:cccp-amazon-private-db-subnet-group"
+        description             = "Private DB subnet group for CCCP Amazon RDS"
+        id                      = "cccp-amazon-private-db-subnet-group"
+        name                    = "cccp-amazon-private-db-subnet-group"
+        name_prefix             = null
+        subnet_ids              = [
+            "subnet-01d11e8635473215c",
+            "subnet-038a7dc18476ef1f3",
+        ]
+        supported_network_types = [
+            "IPV4",
+        ]
+      ~ tags                    = {
+          + "Environment" = "production"
+          + "ManagedBy"   = "Terraform"
+          + "Name"        = "cccp-amazon-private-db-subnet-group"
+          + "Owner"       = "DevOps-Team"
+          + "Project"     = "CCCP-Amazon"
+          + "Terraform"   = "true"
+        }
+      ~ tags_all                = {
+          + "Environment" = "production"
+          + "ManagedBy"   = "Terraform"
+          + "Name"        = "cccp-amazon-private-db-subnet-group"
+          + "Owner"       = "DevOps-Team"
+          + "Project"     = "CCCP-Amazon"
+          + "Terraform"   = "true"
+        }
+        vpc_id                  = "vpc-0917e9782a133e9df"
+    }
+  # aws_ecr_repository.backend will be updated in-place
+  # (imported from "cccp-amazon-server")
+  ~ resource "aws_ecr_repository" "backend" {
+        arn                  = "arn:aws:ecr:ap-south-1:463605761271:repository/cccp-amazon-server"
+        id                   = "cccp-amazon-server"
+        image_tag_mutability = "MUTABLE"
+        name                 = "cccp-amazon-server"
+        registry_id          = "463605761271"
+        repository_url       = "463605761271.dkr.ecr.ap-south-1.amazonaws.com/cccp-amazon-server"
+      ~ tags                 = {
+          + "Application" = "Backend"
+          + "Environment" = "production"
+          + "ManagedBy"   = "Terraform"
+          + "Name"        = "cccp-amazon-server"
+          + "Owner"       = "DevOps-Team"
+          + "Project"     = "CCCP-Amazon"
+          + "Terraform"   = "true"
+        }
+      ~ tags_all             = {
+          + "Application" = "Backend"
+          + "Environment" = "production"
+          + "ManagedBy"   = "Terraform"
+          + "Name"        = "cccp-amazon-server"
+          + "Owner"       = "DevOps-Team"
+          + "Project"     = "CCCP-Amazon"
+          + "Terraform"   = "true"
+        }
+        encryption_configuration {
+            encryption_type = "AES256"
+            kms_key         = null
+        }
+        image_scanning_configuration {
+            scan_on_push = false
+        }
+    }
+  # aws_ecr_repository.frontend will be updated in-place
+  # (imported from "cccp-amazon-client")
+  ~ resource "aws_ecr_repository" "frontend" {
+        arn                  = "arn:aws:ecr:ap-south-1:463605761271:repository/cccp-amazon-client"
+        id                   = "cccp-amazon-client"
+        image_tag_mutability = "MUTABLE"
+        name                 = "cccp-amazon-client"
+        registry_id          = "463605761271"
+        repository_url       = "463605761271.dkr.ecr.ap-south-1.amazonaws.com/cccp-amazon-client"
+      ~ tags                 = {
+          + "Application" = "Frontend"
+          + "Environment" = "production"
+          + "ManagedBy"   = "Terraform"
+          + "Name"        = "cccp-amazon-client"
+          + "Owner"       = "DevOps-Team"
+          + "Project"     = "CCCP-Amazon"
+          + "Terraform"   = "true"
+        }
+      ~ tags_all             = {
+          + "Application" = "Frontend"
+          + "Environment" = "production"
+          + "ManagedBy"   = "Terraform"
+          + "Name"        = "cccp-amazon-client"
+          + "Owner"       = "DevOps-Team"
+          + "Project"     = "CCCP-Amazon"
+          + "Terraform"   = "true"
+        }
+        encryption_configuration {
+            encryption_type = "AES256"
+            kms_key         = null
+        }
+        image_scanning_configuration {
+            scan_on_push = false
+        }
+    }
+  # aws_ecs_cluster.main will be updated in-place
+  # (imported from "CCCP-Amazon-Cluster")
+  ~ resource "aws_ecs_cluster" "main" {
+        arn      = "arn:aws:ecs:ap-south-1:463605761271:cluster/CCCP-Amazon-Cluster"
+        id       = "arn:aws:ecs:ap-south-1:463605761271:cluster/CCCP-Amazon-Cluster"
+        name     = "CCCP-Amazon-Cluster"
+      ~ tags     = {
+          + "Environment" = "production"
+          + "ManagedBy"   = "Terraform"
+          + "Name"        = "CCCP-Amazon-Cluster"
+          + "Owner"       = "DevOps-Team"
+          + "Project"     = "CCCP-Amazon"
+          + "Terraform"   = "true"
+        }
+      ~ tags_all = {
+          + "Environment" = "production"
+          + "ManagedBy"   = "Terraform"
+          + "Name"        = "CCCP-Amazon-Cluster"
+          + "Owner"       = "DevOps-Team"
+          + "Project"     = "CCCP-Amazon"
+          + "Terraform"   = "true"
+        }
+      - configuration {
+          - execute_command_configuration {
+                kms_key_id = null
+              - logging    = "DEFAULT" -> null
+            }
+        }
+        setting {
+            name  = "containerInsights"
+            value = "disabled"
+        }
+    }
+  # aws_ecs_cluster_capacity_providers.main will be updated in-place
+  # (imported from "CCCP-Amazon-Cluster")
+  ~ resource "aws_ecs_cluster_capacity_providers" "main" {
+        capacity_providers = [
+            "FARGATE",
+            "FARGATE_SPOT",
+        ]
+        cluster_name       = "CCCP-Amazon-Cluster"
+        id                 = "CCCP-Amazon-Cluster"
+      + default_capacity_provider_strategy {
+          + base              = 0
+          + capacity_provider = "FARGATE"
+          + weight            = 1
+        }
+    }
+  # aws_ecs_service.backend will be updated in-place
+  # (imported from "CCCP-Amazon-Cluster/CCCP-Amazon-Backend-service-qd0nfiny")
+  ~ resource "aws_ecs_service" "backend" {
+      ~ availability_zone_rebalancing      = "ENABLED" -> "DISABLED"
+        cluster                            = "arn:aws:ecs:ap-south-1:463605761271:cluster/CCCP-Amazon-Cluster"
+        deployment_maximum_percent         = 200
+        deployment_minimum_healthy_percent = 100
+        desired_count                      = 0
+        enable_ecs_managed_tags            = true
+        enable_execute_command             = false
+        health_check_grace_period_seconds  = 0
+        iam_role                           = "/aws-service-role/ecs.amazonaws.com/AWSServiceRoleForECS"
+        id                                 = "arn:aws:ecs:ap-south-1:463605761271:service/CCCP-Amazon-Cluster/CCCP-Amazon-Backend-service-qd0nfiny"
+        launch_type                        = "FARGATE"
+        name                               = "CCCP-Amazon-Backend-service-qd0nfiny"
+        platform_version                   = "LATEST"
+        propagate_tags                     = "NONE"
+        scheduling_strategy                = "REPLICA"
+      ~ tags                               = {
+          + "Application" = "Backend"
+          + "Environment" = "production"
+          + "ManagedBy"   = "Terraform"
+          + "Name"        = "CCCP-Amazon-Backend-service"
+          + "Owner"       = "DevOps-Team"
+          + "Project"     = "CCCP-Amazon"
+          + "Terraform"   = "true"
+        }
+      ~ tags_all                           = {
+          + "Application" = "Backend"
+          + "Environment" = "production"
+          + "ManagedBy"   = "Terraform"
+          + "Name"        = "CCCP-Amazon-Backend-service"
+          + "Owner"       = "DevOps-Team"
+          + "Project"     = "CCCP-Amazon"
+          + "Terraform"   = "true"
+        }
+        task_definition                    = "CCCP-Amazon-Backend:3"
+        triggers                           = {}
+      + wait_for_steady_state              = false
+      ~ deployment_circuit_breaker {
+          - enable   = true -> null
+          - rollback = true -> null
+        }
+        deployment_controller {
+            type = "ECS"
+        }
+      - load_balancer {
+          - container_name   = "server" -> null
+          - container_port   = 5000 -> null
+            elb_name         = null
+          - target_group_arn = "arn:aws:elasticloadbalancing:ap-south-1:463605761271:targetgroup/CCCP-Amazon-Backend-TG/d32463bbbf40a6f1" -> null
+        }
+      + load_balancer {
+          + container_name   = "cccp-amazon-server"
+          + container_port   = 5000
+            elb_name         = null
+          + target_group_arn = "arn:aws:elasticloadbalancing:ap-south-1:463605761271:targetgroup/CCCP-Amazon-Backend-TG/d32463bbbf40a6f1"
+        }
+      ~ network_configuration {
+            assign_public_ip = true
+            security_groups  = [
+                "sg-02d3fa43801dbce95",
+            ]
+          ~ subnets          = [
+              - "subnet-01bbd4a84d9636351",
+              - "subnet-0edf212ff0ecede80",
+              + "subnet-01d11e8635473215c",
+              + "subnet-038a7dc18476ef1f3",
+            ]
+        }
+    }
+  # aws_ecs_service.frontend will be updated in-place
+  # (imported from "CCCP-Amazon-Cluster/CCCP-Amazon-Frontend-service")
+  ~ resource "aws_ecs_service" "frontend" {
+      ~ availability_zone_rebalancing      = "ENABLED" -> "DISABLED"
+        cluster                            = "arn:aws:ecs:ap-south-1:463605761271:cluster/CCCP-Amazon-Cluster"
+        deployment_maximum_percent         = 200
+        deployment_minimum_healthy_percent = 100
+        desired_count                      = 0
+      ~ enable_ecs_managed_tags            = false -> true
+        enable_execute_command             = false
+        health_check_grace_period_seconds  = 0
+        iam_role                           = "/aws-service-role/ecs.amazonaws.com/AWSServiceRoleForECS"
+        id                                 = "arn:aws:ecs:ap-south-1:463605761271:service/CCCP-Amazon-Cluster/CCCP-Amazon-Frontend-service"
+        launch_type                        = "FARGATE"
+        name                               = "CCCP-Amazon-Frontend-service"
+        platform_version                   = "LATEST"
+        propagate_tags                     = "NONE"
+        scheduling_strategy                = "REPLICA"
+      ~ tags                               = {
+          + "Application" = "Frontend"
+          + "Environment" = "production"
+          + "ManagedBy"   = "Terraform"
+          + "Name"        = "CCCP-Amazon-Frontend-service"
+          + "Owner"       = "DevOps-Team"
+          + "Project"     = "CCCP-Amazon"
+          + "Terraform"   = "true"
+        }
+      ~ tags_all                           = {
+          + "Application" = "Frontend"
+          + "Environment" = "production"
+          + "ManagedBy"   = "Terraform"
+          + "Name"        = "CCCP-Amazon-Frontend-service"
+          + "Owner"       = "DevOps-Team"
+          + "Project"     = "CCCP-Amazon"
+          + "Terraform"   = "true"
+        }
+        task_definition                    = "CCCP-Amazon-Frontend:1"
+        triggers                           = {}
+      + wait_for_steady_state              = false
+        deployment_circuit_breaker {
+            enable   = false
+            rollback = false
+        }
+        deployment_controller {
+            type = "ECS"
+        }
+      - load_balancer {
+          - container_name   = "client" -> null
+          - container_port   = 80 -> null
+            elb_name         = null
+          - target_group_arn = "arn:aws:elasticloadbalancing:ap-south-1:463605761271:targetgroup/CCCP-Amazon-Frontend-TG/2087634b8d132504" -> null
+        }
+      + load_balancer {
+          + container_name   = "cccp-amazon-client"
+          + container_port   = 80
+            elb_name         = null
+          + target_group_arn = "arn:aws:elasticloadbalancing:ap-south-1:463605761271:targetgroup/CCCP-Amazon-Frontend-TG/2087634b8d132504"
+        }
+      ~ network_configuration {
+            assign_public_ip = true
+            security_groups  = [
+                "sg-02d3fa43801dbce95",
+            ]
+          ~ subnets          = [
+              - "subnet-01bbd4a84d9636351",
+              - "subnet-0edf212ff0ecede80",
+              + "subnet-01d11e8635473215c",
+              + "subnet-038a7dc18476ef1f3",
+            ]
+        }
+    }
+  # aws_iam_openid_connect_provider.github will be updated in-place
+  # (imported from "arn:aws:iam::463605761271:oidc-provider/token.actions.githubusercontent.com")
+  ~ resource "aws_iam_openid_connect_provider" "github" {
+        arn             = "arn:aws:iam::463605761271:oidc-provider/token.actions.githubusercontent.com"
+        client_id_list  = [
+            "sts.amazonaws.com",
+        ]
+        id              = "arn:aws:iam::463605761271:oidc-provider/token.actions.githubusercontent.com"
+      ~ tags            = {
+          + "Environment" = "production"
+          + "ManagedBy"   = "Terraform"
+          + "Name"        = "GitHub-OIDC-Provider"
+          + "Owner"       = "DevOps-Team"
+          + "Project"     = "CCCP-Amazon"
+          + "Terraform"   = "true"
+        }
+      ~ tags_all        = {
+          + "Environment" = "production"
+          + "ManagedBy"   = "Terraform"
+          + "Name"        = "GitHub-OIDC-Provider"
+          + "Owner"       = "DevOps-Team"
+          + "Project"     = "CCCP-Amazon"
+          + "Terraform"   = "true"
+        }
+        thumbprint_list = [
+            "ab9d0263244dd0326eb67015705a667e79cfe998",
+        ]
+        url             = "token.actions.githubusercontent.com"
+    }
+  # aws_iam_role.ecs_task_execution will be updated in-place
+  # (imported from "CCCP-Amazon-ECS-TaskExecutionRole")
+  ~ resource "aws_iam_role" "ecs_task_execution" {
+        arn                   = "arn:aws:iam::463605761271:role/CCCP-Amazon-ECS-TaskExecutionRole"
+        assume_role_policy    = jsonencode(
+            {
+                Statement = [
+                    {
+                        Action    = "sts:AssumeRole"
+                        Effect    = "Allow"
+                        Principal = {
+                            Service = "ecs-tasks.amazonaws.com"
+                        }
+                        Sid       = ""
+                    },
+                ]
+                Version   = "2012-10-17"
+            }
+        )
+        create_date           = "2026-10-04T14:29:51Z"
+        description           = "Allows ECS tasks to call AWS services on your behalf."
+        force_detach_policies = false
+        id                    = "CCCP-Amazon-ECS-TaskExecutionRole"
+        managed_policy_arns   = [
+            "arn:aws:iam::aws:policy/service-role/AmazonECSTaskExecutionRolePolicy",
+        ]
+        max_session_duration  = 3600
+        name                  = "CCCP-Amazon-ECS-TaskExecutionRole"
+        name_prefix           = null
+        path                  = "/"
+        permissions_boundary  = null
+      ~ tags                  = {
+          + "Environment" = "production"
+          + "ManagedBy"   = "Terraform"
+          + "Name"        = "CCCP-Amazon-ECS-TaskExecutionRole"
+          + "Owner"       = "DevOps-Team"
+          + "Project"     = "CCCP-Amazon"
+          + "Terraform"   = "true"
+        }
+      ~ tags_all              = {
+          + "Environment" = "production"
+          + "ManagedBy"   = "Terraform"
+          + "Name"        = "CCCP-Amazon-ECS-TaskExecutionRole"
+          + "Owner"       = "DevOps-Team"
+          + "Project"     = "CCCP-Amazon"
+          + "Terraform"   = "true"
+        }
+        unique_id             = "AROAWX4IOQT34WOZYJBFG"
+    }
+  # aws_iam_role.github_actions will be updated in-place
+  # (imported from "CCCP-Amazon-GitHubActions-Role")
+  ~ resource "aws_iam_role" "github_actions" {
+        arn                   = "arn:aws:iam::463605761271:role/CCCP-Amazon-GitHubActions-Role"
+        assume_role_policy    = jsonencode(
+            {
+                Statement = [
+                    {
+                        Action    = "sts:AssumeRoleWithWebIdentity"
+                        Condition = {
+                            StringEquals = {
+                                "token.actions.githubusercontent.com:aud" = "sts.amazonaws.com"
+                                "token.actions.githubusercontent.com:sub" = "repo:Yogeshwar312205@195626097/CCCP_Amazon@1401499902:ref:refs/heads/main"
+                            }
+                        }
+                        Effect    = "Allow"
+                        Principal = {
+                            Federated = "arn:aws:iam::463605761271:oidc-provider/token.actions.githubusercontent.com"
+                        }
+                    },
+                ]
+                Version   = "2012-10-17"
+            }
+        )
+        create_date           = "2026-10-05T16:25:20Z"
+        description           = "OIDC role for GitHub Actions CI/CD deployment of CCCP Amazon"
+        force_detach_policies = false
+        id                    = "CCCP-Amazon-GitHubActions-Role"
+        managed_policy_arns   = [
+            "arn:aws:iam::aws:policy/AdministratorAccess",
+        ]
+        max_session_duration  = 3600
+        name                  = "CCCP-Amazon-GitHubActions-Role"
+        name_prefix           = null
+        path                  = "/"
+        permissions_boundary  = null
+      ~ tags                  = {
+          + "Environment" = "production"
+          + "ManagedBy"   = "Terraform"
+          + "Name"        = "CCCP-Amazon-GitHubActions-Role"
+          + "Owner"       = "DevOps-Team"
+          + "Project"     = "CCCP-Amazon"
+          + "Terraform"   = "true"
+        }
+      ~ tags_all              = {
+          + "Environment" = "production"
+          + "ManagedBy"   = "Terraform"
+          + "Name"        = "CCCP-Amazon-GitHubActions-Role"
+          + "Owner"       = "DevOps-Team"
+          + "Project"     = "CCCP-Amazon"
+          + "Terraform"   = "true"
+        }
+        unique_id             = "AROAWX4IOQT3VKA7WS7F4"
+        inline_policy {
+            name   = "CCCP-Amazon-ECS-Deployment"
+            policy = jsonencode(
+                {
+                    Statement = [
+                        {
+                            Action   = [
+                                "ecs:UpdateService",
+                                "ecs:DescribeServices",
+                            ]
+                            Effect   = "Allow"
+                            Resource = [
+                                "arn:aws:ecs:ap-south-1:463605761271:service/CCCP-Amazon-Cluster/CCCP-Amazon-Frontend-service",
+                                "arn:aws:ecs:ap-south-1:463605761271:service/CCCP-Amazon-Cluster/CCCP-Amazon-Backend-service-qd0nfiny",
+                            ]
+                            Sid      = "ECSDeployment"
+                        },
+                    ]
+                    Version   = "2012-10-17"
+                }
+            )
+        }
+    }
+  # aws_iam_role_policy_attachment.ecs_task_execution will be imported
+    resource "aws_iam_role_policy_attachment" "ecs_task_execution" {
+        id         = "CCCP-Amazon-ECS-TaskExecutionRole-arn:aws:iam::aws:policy/service-role/AmazonECSTaskExecutionRolePolicy"
+        policy_arn = "arn:aws:iam::aws:policy/service-role/AmazonECSTaskExecutionRolePolicy"
+        role       = "CCCP-Amazon-ECS-TaskExecutionRole"
+    }
+  # aws_iam_role_policy_attachment.github_actions_admin will be imported
+    resource "aws_iam_role_policy_attachment" "github_actions_admin" {
+        id         = "CCCP-Amazon-GitHubActions-Role-arn:aws:iam::aws:policy/AdministratorAccess"
+        policy_arn = "arn:aws:iam::aws:policy/AdministratorAccess"
+        role       = "CCCP-Amazon-GitHubActions-Role"
+    }
+  # aws_internet_gateway.main will be updated in-place
+  # (imported from "igw-0a6d08b9ad1bf91a1")
+  ~ resource "aws_internet_gateway" "main" {
+        arn      = "arn:aws:ec2:ap-south-1:463605761271:internet-gateway/igw-0a6d08b9ad1bf91a1"
+        id       = "igw-0a6d08b9ad1bf91a1"
+        owner_id = "463605761271"
+      ~ tags     = {
+          + "Environment" = "production"
+          + "ManagedBy"   = "Terraform"
+            "Name"        = "CCCP-Amazon-VPC-igw"
+          + "Owner"       = "DevOps-Team"
+          + "Project"     = "CCCP-Amazon"
+          + "Terraform"   = "true"
+        }
+      ~ tags_all = {
+          + "Environment" = "production"
+          + "ManagedBy"   = "Terraform"
+            "Name"        = "CCCP-Amazon-VPC-igw"
+          + "Owner"       = "DevOps-Team"
+          + "Project"     = "CCCP-Amazon"
+          + "Terraform"   = "true"
+        }
+        vpc_id   = "vpc-0917e9782a133e9df"
+    }
+  # aws_lb.main will be updated in-place
+  # (imported from "arn:aws:elasticloadbalancing:ap-south-1:463605761271:loadbalancer/app/CCCP-Amazon-ALB/58852597e80a73bc")
+  ~ resource "aws_lb" "main" {
+        arn                                                          = "arn:aws:elasticloadbalancing:ap-south-1:463605761271:loadbalancer/app/CCCP-Amazon-ALB/58852597e80a73bc"
+        arn_suffix                                                   = "app/CCCP-Amazon-ALB/58852597e80a73bc"
+        client_keep_alive                                            = 3600
+        customer_owned_ipv4_pool                                     = null
+        desync_mitigation_mode                                       = "defensive"
+        dns_name                                                     = "CCCP-Amazon-ALB-775750234.ap-south-1.elb.amazonaws.com"
+        drop_invalid_header_fields                                   = false
+        enable_cross_zone_load_balancing                             = true
+        enable_deletion_protection                                   = false
+        enable_http2                                                 = true
+        enable_tls_version_and_cipher_suite_headers                  = false
+        enable_waf_fail_open                                         = false
+        enable_xff_client_port                                       = false
+        enable_zonal_shift                                           = false
+        enforce_security_group_inbound_rules_on_private_link_traffic = null
+        id                                                           = "arn:aws:elasticloadbalancing:ap-south-1:463605761271:loadbalancer/app/CCCP-Amazon-ALB/58852597e80a73bc"
+        idle_timeout                                                 = 60
+        internal                                                     = false
+        ip_address_type                                              = "ipv4"
+        load_balancer_type                                           = "application"
+        name                                                         = "CCCP-Amazon-ALB"
+        name_prefix                                                  = null
+        preserve_host_header                                         = false
+        security_groups                                              = [
+            "sg-0afb251298ff5b3bf",
+        ]
+        subnets                                                      = [
+            "subnet-01bbd4a84d9636351",
+            "subnet-0edf212ff0ecede80",
+        ]
+      ~ tags                                                         = {
+          + "Environment" = "production"
+          + "ManagedBy"   = "Terraform"
+          + "Name"        = "CCCP-Amazon-ALB"
+          + "Owner"       = "DevOps-Team"
+          + "Project"     = "CCCP-Amazon"
+          + "Terraform"   = "true"
+        }
+      ~ tags_all                                                     = {
+          + "Environment" = "production"
+          + "ManagedBy"   = "Terraform"
+          + "Name"        = "CCCP-Amazon-ALB"
+          + "Owner"       = "DevOps-Team"
+          + "Project"     = "CCCP-Amazon"
+          + "Terraform"   = "true"
+        }
+        vpc_id                                                       = "vpc-0917e9782a133e9df"
+        xff_header_processing_mode                                   = "append"
+        zone_id                                                      = "ZP97RAFLXTNZK"
+        access_logs {
+            bucket  = null
+            enabled = false
+            prefix  = null
+        }
+        connection_logs {
+            bucket  = null
+            enabled = false
+            prefix  = null
+        }
+        subnet_mapping {
+            allocation_id        = null
+            ipv6_address         = null
+            outpost_id           = null
+            private_ipv4_address = null
+            subnet_id            = "subnet-01bbd4a84d9636351"
+        }
+        subnet_mapping {
+            allocation_id        = null
+            ipv6_address         = null
+            outpost_id           = null
+            private_ipv4_address = null
+            subnet_id            = "subnet-0edf212ff0ecede80"
+        }
+    }
+  # aws_lb_listener.http will be updated in-place
+  # (imported from "arn:aws:elasticloadbalancing:ap-south-1:463605761271:listener/app/CCCP-Amazon-ALB/58852597e80a73bc/41d9d84ec0cc5016")
+  ~ resource "aws_lb_listener" "http" {
+        arn                                                                 = "arn:aws:elasticloadbalancing:ap-south-1:463605761271:listener/app/CCCP-Amazon-ALB/58852597e80a73bc/41d9d84ec0cc5016"
+        id                                                                  = "arn:aws:elasticloadbalancing:ap-south-1:463605761271:listener/app/CCCP-Amazon-ALB/58852597e80a73bc/41d9d84ec0cc5016"
+        load_balancer_arn                                                   = "arn:aws:elasticloadbalancing:ap-south-1:463605761271:loadbalancer/app/CCCP-Amazon-ALB/58852597e80a73bc"
+        port                                                                = 80
+        protocol                                                            = "HTTP"
+        routing_http_response_access_control_allow_credentials_header_value = null
+        routing_http_response_access_control_allow_headers_header_value     = null
+        routing_http_response_access_control_allow_methods_header_value     = null
+        routing_http_response_access_control_allow_origin_header_value      = null
+        routing_http_response_access_control_expose_headers_header_value    = null
+        routing_http_response_access_control_max_age_header_value           = null
+        routing_http_response_content_security_policy_header_value          = null
+        routing_http_response_server_enabled                                = true
+        routing_http_response_strict_transport_security_header_value        = null
+        routing_http_response_x_content_type_options_header_value           = null
+        routing_http_response_x_frame_options_header_value                  = null
+        ssl_policy                                                          = null
+      ~ tags                                                                = {
+          + "Environment" = "production"
+          + "ManagedBy"   = "Terraform"
+          + "Name"        = "CCCP-Amazon-Listener-HTTP"
+          + "Owner"       = "DevOps-Team"
+          + "Project"     = "CCCP-Amazon"
+          + "Terraform"   = "true"
+        }
+      ~ tags_all                                                            = {
+          + "Environment" = "production"
+          + "ManagedBy"   = "Terraform"
+          + "Name"        = "CCCP-Amazon-Listener-HTTP"
+          + "Owner"       = "DevOps-Team"
+          + "Project"     = "CCCP-Amazon"
+          + "Terraform"   = "true"
+        }
+      ~ default_action {
+            order            = 0
+            target_group_arn = "arn:aws:elasticloadbalancing:ap-south-1:463605761271:targetgroup/CCCP-Amazon-Frontend-TG/2087634b8d132504"
+            type             = "forward"
+          - forward {
+              - stickiness {
+                  - duration = 0 -> null
+                  - enabled  = false -> null
+                }
+              - target_group {
+                  - arn    = "arn:aws:elasticloadbalancing:ap-south-1:463605761271:targetgroup/CCCP-Amazon-Frontend-TG/2087634b8d132504" -> null
+                  - weight = 1 -> null
+                }
+            }
+        }
+    }
+  # aws_lb_listener_rule.api will be updated in-place
+  # (imported from "arn:aws:elasticloadbalancing:ap-south-1:463605761271:listener-rule/app/CCCP-Amazon-ALB/58852597e80a73bc/41d9d84ec0cc5016/960768855b2e9593")
+  ~ resource "aws_lb_listener_rule" "api" {
+        arn          = "arn:aws:elasticloadbalancing:ap-south-1:463605761271:listener-rule/app/CCCP-Amazon-ALB/58852597e80a73bc/41d9d84ec0cc5016/960768855b2e9593"
+        id           = "arn:aws:elasticloadbalancing:ap-south-1:463605761271:listener-rule/app/CCCP-Amazon-ALB/58852597e80a73bc/41d9d84ec0cc5016/960768855b2e9593"
+        listener_arn = "arn:aws:elasticloadbalancing:ap-south-1:463605761271:listener/app/CCCP-Amazon-ALB/58852597e80a73bc/41d9d84ec0cc5016"
+        priority     = 10
+      ~ tags         = {
+          + "Environment" = "production"
+          + "ManagedBy"   = "Terraform"
+          + "Name"        = "CCCP-Amazon-Rule-API"
+          + "Owner"       = "DevOps-Team"
+          + "Project"     = "CCCP-Amazon"
+          + "Terraform"   = "true"
+        }
+      ~ tags_all     = {
+          + "Environment" = "production"
+          + "ManagedBy"   = "Terraform"
+          + "Name"        = "CCCP-Amazon-Rule-API"
+          + "Owner"       = "DevOps-Team"
+          + "Project"     = "CCCP-Amazon"
+          + "Terraform"   = "true"
+        }
+        action {
+            order            = 0
+            target_group_arn = "arn:aws:elasticloadbalancing:ap-south-1:463605761271:targetgroup/CCCP-Amazon-Backend-TG/d32463bbbf40a6f1"
+            type             = "forward"
+            forward {
+                stickiness {
+                    duration = 0
+                    enabled  = false
+                }
+                target_group {
+                    arn    = "arn:aws:elasticloadbalancing:ap-south-1:463605761271:targetgroup/CCCP-Amazon-Backend-TG/d32463bbbf40a6f1"
+                    weight = 1
+                }
+            }
+        }
+        condition {
+            path_pattern {
+                values = [
+                    "/api/*",
+                ]
+            }
+        }
+    }
+  # aws_lb_listener_rule.uploads will be updated in-place
+  # (imported from "arn:aws:elasticloadbalancing:ap-south-1:463605761271:listener-rule/app/CCCP-Amazon-ALB/58852597e80a73bc/41d9d84ec0cc5016/671c5f9feabd64f4")
+  ~ resource "aws_lb_listener_rule" "uploads" {
+        arn          = "arn:aws:elasticloadbalancing:ap-south-1:463605761271:listener-rule/app/CCCP-Amazon-ALB/58852597e80a73bc/41d9d84ec0cc5016/671c5f9feabd64f4"
+        id           = "arn:aws:elasticloadbalancing:ap-south-1:463605761271:listener-rule/app/CCCP-Amazon-ALB/58852597e80a73bc/41d9d84ec0cc5016/671c5f9feabd64f4"
+        listener_arn = "arn:aws:elasticloadbalancing:ap-south-1:463605761271:listener/app/CCCP-Amazon-ALB/58852597e80a73bc/41d9d84ec0cc5016"
+        priority     = 20
+      ~ tags         = {
+          + "Environment" = "production"
+          + "ManagedBy"   = "Terraform"
+          + "Name"        = "CCCP-Amazon-Rule-Uploads"
+          + "Owner"       = "DevOps-Team"
+          + "Project"     = "CCCP-Amazon"
+          + "Terraform"   = "true"
+        }
+      ~ tags_all     = {
+          + "Environment" = "production"
+          + "ManagedBy"   = "Terraform"
+          + "Name"        = "CCCP-Amazon-Rule-Uploads"
+          + "Owner"       = "DevOps-Team"
+          + "Project"     = "CCCP-Amazon"
+          + "Terraform"   = "true"
+        }
+        action {
+            order            = 0
+            target_group_arn = "arn:aws:elasticloadbalancing:ap-south-1:463605761271:targetgroup/CCCP-Amazon-Backend-TG/d32463bbbf40a6f1"
+            type             = "forward"
+            forward {
+                stickiness {
+                    duration = 0
+                    enabled  = false
+                }
+                target_group {
+                    arn    = "arn:aws:elasticloadbalancing:ap-south-1:463605761271:targetgroup/CCCP-Amazon-Backend-TG/d32463bbbf40a6f1"
+                    weight = 1
+                }
+            }
+        }
+        condition {
+            path_pattern {
+                values = [
+                    "/uploads/*",
+                ]
+            }
+        }
+    }
+  # aws_lb_target_group.backend will be updated in-place
+  # (imported from "arn:aws:elasticloadbalancing:ap-south-1:463605761271:targetgroup/CCCP-Amazon-Backend-TG/d32463bbbf40a6f1")
+  ~ resource "aws_lb_target_group" "backend" {
+        arn                                = "arn:aws:elasticloadbalancing:ap-south-1:463605761271:targetgroup/CCCP-Amazon-Backend-TG/d32463bbbf40a6f1"
+        arn_suffix                         = "targetgroup/CCCP-Amazon-Backend-TG/d32463bbbf40a6f1"
+        deregistration_delay               = "300"
+        id                                 = "arn:aws:elasticloadbalancing:ap-south-1:463605761271:targetgroup/CCCP-Amazon-Backend-TG/d32463bbbf40a6f1"
+        ip_address_type                    = "ipv4"
+      + lambda_multi_value_headers_enabled = false
+        load_balancer_arns                 = [
+            "arn:aws:elasticloadbalancing:ap-south-1:463605761271:loadbalancer/app/CCCP-Amazon-ALB/58852597e80a73bc",
+        ]
+        load_balancing_algorithm_type      = "round_robin"
+        load_balancing_anomaly_mitigation  = "off"
+        load_balancing_cross_zone_enabled  = "use_load_balancer_configuration"
+        name                               = "CCCP-Amazon-Backend-TG"
+        name_prefix                        = null
+        port                               = 5000
+        protocol                           = "HTTP"
+        protocol_version                   = "HTTP1"
+      + proxy_protocol_v2                  = false
+        slow_start                         = 0
+      ~ tags                               = {
+          + "Environment" = "production"
+          + "ManagedBy"   = "Terraform"
+          + "Name"        = "CCCP-Amazon-Backend-TG"
+          + "Owner"       = "DevOps-Team"
+          + "Project"     = "CCCP-Amazon"
+          + "Terraform"   = "true"
+        }
+      ~ tags_all                           = {
+          + "Environment" = "production"
+          + "ManagedBy"   = "Terraform"
+          + "Name"        = "CCCP-Amazon-Backend-TG"
+          + "Owner"       = "DevOps-Team"
+          + "Project"     = "CCCP-Amazon"
+          + "Terraform"   = "true"
+        }
+        target_type                        = "ip"
+        vpc_id                             = "vpc-0917e9782a133e9df"
+        health_check {
+            enabled             = true
+            healthy_threshold   = 5
+            interval            = 30
+            matcher             = "200"
+            path                = "/api/v1/health"
+            port                = "traffic-port"
+            protocol            = "HTTP"
+            timeout             = 5
+            unhealthy_threshold = 2
+        }
+        stickiness {
+            cookie_duration = 86400
+            cookie_name     = null
+            enabled         = false
+            type            = "lb_cookie"
+        }
+        target_failover {}
+        target_group_health {
+            dns_failover {
+                minimum_healthy_targets_count      = "1"
+                minimum_healthy_targets_percentage = "off"
+            }
+            unhealthy_state_routing {
+                minimum_healthy_targets_count      = 1
+                minimum_healthy_targets_percentage = "off"
+            }
+        }
+        target_health_state {}
+    }
+  # aws_lb_target_group.frontend will be updated in-place
+  # (imported from "arn:aws:elasticloadbalancing:ap-south-1:463605761271:targetgroup/CCCP-Amazon-Frontend-TG/2087634b8d132504")
+  ~ resource "aws_lb_target_group" "frontend" {
+        arn                                = "arn:aws:elasticloadbalancing:ap-south-1:463605761271:targetgroup/CCCP-Amazon-Frontend-TG/2087634b8d132504"
+        arn_suffix                         = "targetgroup/CCCP-Amazon-Frontend-TG/2087634b8d132504"
+        deregistration_delay               = "300"
+        id                                 = "arn:aws:elasticloadbalancing:ap-south-1:463605761271:targetgroup/CCCP-Amazon-Frontend-TG/2087634b8d132504"
+        ip_address_type                    = "ipv4"
+      + lambda_multi_value_headers_enabled = false
+        load_balancer_arns                 = [
+            "arn:aws:elasticloadbalancing:ap-south-1:463605761271:loadbalancer/app/CCCP-Amazon-ALB/58852597e80a73bc",
+        ]
+        load_balancing_algorithm_type      = "round_robin"
+        load_balancing_anomaly_mitigation  = "off"
+        load_balancing_cross_zone_enabled  = "use_load_balancer_configuration"
+        name                               = "CCCP-Amazon-Frontend-TG"
+        name_prefix                        = null
+        port                               = 80
+        protocol                           = "HTTP"
+        protocol_version                   = "HTTP1"
+      + proxy_protocol_v2                  = false
+        slow_start                         = 0
+      ~ tags                               = {
+          + "Environment" = "production"
+          + "ManagedBy"   = "Terraform"
+          + "Name"        = "CCCP-Amazon-Frontend-TG"
+          + "Owner"       = "DevOps-Team"
+          + "Project"     = "CCCP-Amazon"
+          + "Terraform"   = "true"
+        }
+      ~ tags_all                           = {
+          + "Environment" = "production"
+          + "ManagedBy"   = "Terraform"
+          + "Name"        = "CCCP-Amazon-Frontend-TG"
+          + "Owner"       = "DevOps-Team"
+          + "Project"     = "CCCP-Amazon"
+          + "Terraform"   = "true"
+        }
+        target_type                        = "ip"
+        vpc_id                             = "vpc-0917e9782a133e9df"
+        health_check {
+            enabled             = true
+            healthy_threshold   = 2
+            interval            = 30
+            matcher             = "200"
+            path                = "/"
+            port                = "traffic-port"
+            protocol            = "HTTP"
+            timeout             = 5
+            unhealthy_threshold = 2
+        }
+        stickiness {
+            cookie_duration = 86400
+            cookie_name     = null
+            enabled         = false
+            type            = "lb_cookie"
+        }
+        target_failover {}
+        target_group_health {
+            dns_failover {
+                minimum_healthy_targets_count      = "1"
+                minimum_healthy_targets_percentage = "off"
+            }
+            unhealthy_state_routing {
+                minimum_healthy_targets_count      = 1
+                minimum_healthy_targets_percentage = "off"
+            }
+        }
+        target_health_state {}
+    }
+  # aws_route.public_internet will be created
+  + resource "aws_route" "public_internet" {
+      + destination_cidr_block = "0.0.0.0/0"
+      + gateway_id             = "igw-0a6d08b9ad1bf91a1"
+      + id                     = (known after apply)
+      + instance_id            = (known after apply)
+      + instance_owner_id      = (known after apply)
+      + network_interface_id   = (known after apply)
+      + origin                 = (known after apply)
+      + route_table_id         = "rtb-003fd08f83e9480f6"
+      + state                  = (known after apply)
+    }
+  # aws_route_table.private_1 will be updated in-place
+  # (imported from "rtb-0fb72b61ca5b909f6")
+  ~ resource "aws_route_table" "private_1" {
+        arn              = "arn:aws:ec2:ap-south-1:463605761271:route-table/rtb-0fb72b61ca5b909f6"
+        id               = "rtb-0fb72b61ca5b909f6"
+        owner_id         = "463605761271"
+        propagating_vgws = []
+        route            = []
+      ~ tags             = {
+          + "Environment" = "production"
+          + "ManagedBy"   = "Terraform"
+            "Name"        = "CCCP-Amazon-VPC-rtb-private1-ap-south-1a"
+          + "Owner"       = "DevOps-Team"
+          + "Project"     = "CCCP-Amazon"
+          + "Terraform"   = "true"
+          + "Type"        = "Private"
+        }
+      ~ tags_all         = {
+          + "Environment" = "production"
+          + "ManagedBy"   = "Terraform"
+            "Name"        = "CCCP-Amazon-VPC-rtb-private1-ap-south-1a"
+          + "Owner"       = "DevOps-Team"
+          + "Project"     = "CCCP-Amazon"
+          + "Terraform"   = "true"
+          + "Type"        = "Private"
+        }
+        vpc_id           = "vpc-0917e9782a133e9df"
+    }
+  # aws_route_table.private_2 will be updated in-place
+  # (imported from "rtb-06ea7d098c83887d1")
+  ~ resource "aws_route_table" "private_2" {
+        arn              = "arn:aws:ec2:ap-south-1:463605761271:route-table/rtb-06ea7d098c83887d1"
+        id               = "rtb-06ea7d098c83887d1"
+        owner_id         = "463605761271"
+        propagating_vgws = []
+        route            = []
+      ~ tags             = {
+          + "Environment" = "production"
+          + "ManagedBy"   = "Terraform"
+            "Name"        = "CCCP-Amazon-VPC-rtb-private2-ap-south-1b"
+          + "Owner"       = "DevOps-Team"
+          + "Project"     = "CCCP-Amazon"
+          + "Terraform"   = "true"
+          + "Type"        = "Private"
+        }
+      ~ tags_all         = {
+          + "Environment" = "production"
+          + "ManagedBy"   = "Terraform"
+            "Name"        = "CCCP-Amazon-VPC-rtb-private2-ap-south-1b"
+          + "Owner"       = "DevOps-Team"
+          + "Project"     = "CCCP-Amazon"
+          + "Terraform"   = "true"
+          + "Type"        = "Private"
+        }
+        vpc_id           = "vpc-0917e9782a133e9df"
+    }
+  # aws_route_table.public will be updated in-place
+  # (imported from "rtb-003fd08f83e9480f6")
+  ~ resource "aws_route_table" "public" {
+        arn              = "arn:aws:ec2:ap-south-1:463605761271:route-table/rtb-003fd08f83e9480f6"
+        id               = "rtb-003fd08f83e9480f6"
+        owner_id         = "463605761271"
+        propagating_vgws = []
+        route            = [
+            {
+                carrier_gateway_id         = null
+                cidr_block                 = "0.0.0.0/0"
+                core_network_arn           = null
+                destination_prefix_list_id = null
+                egress_only_gateway_id     = null
+                gateway_id                 = "igw-0a6d08b9ad1bf91a1"
+                ipv6_cidr_block            = null
+                local_gateway_id           = null
+                nat_gateway_id             = null
+                network_interface_id       = null
+                transit_gateway_id         = null
+                vpc_endpoint_id            = null
+                vpc_peering_connection_id  = null
+            },
+        ]
+      ~ tags             = {
+          + "Environment" = "production"
+          + "ManagedBy"   = "Terraform"
+            "Name"        = "CCCP-Amazon-VPC-rtb-public"
+          + "Owner"       = "DevOps-Team"
+          + "Project"     = "CCCP-Amazon"
+          + "Terraform"   = "true"
+          + "Type"        = "Public"
+        }
+      ~ tags_all         = {
+          + "Environment" = "production"
+          + "ManagedBy"   = "Terraform"
+            "Name"        = "CCCP-Amazon-VPC-rtb-public"
+          + "Owner"       = "DevOps-Team"
+          + "Project"     = "CCCP-Amazon"
+          + "Terraform"   = "true"
+          + "Type"        = "Public"
+        }
+        vpc_id           = "vpc-0917e9782a133e9df"
+    }
+  # aws_route_table_association.private_1 will be imported
+    resource "aws_route_table_association" "private_1" {
+        gateway_id     = null
+        id             = "rtbassoc-003382e7bcae24539"
+        route_table_id = "rtb-0fb72b61ca5b909f6"
+        subnet_id      = "subnet-038a7dc18476ef1f3"
+    }
+  # aws_route_table_association.private_2 will be imported
+    resource "aws_route_table_association" "private_2" {
+        gateway_id     = null
+        id             = "rtbassoc-04012abcec3ee3cb5"
+        route_table_id = "rtb-06ea7d098c83887d1"
+        subnet_id      = "subnet-01d11e8635473215c"
+    }
+  # aws_route_table_association.public_1 will be imported
+    resource "aws_route_table_association" "public_1" {
+        gateway_id     = null
+        id             = "rtbassoc-0361ab05edac52952"
+        route_table_id = "rtb-003fd08f83e9480f6"
+        subnet_id      = "subnet-0edf212ff0ecede80"
+    }
+  # aws_route_table_association.public_2 will be imported
+    resource "aws_route_table_association" "public_2" {
+        gateway_id     = null
+        id             = "rtbassoc-0577735b521d2353d"
+        route_table_id = "rtb-003fd08f83e9480f6"
+        subnet_id      = "subnet-01bbd4a84d9636351"
+    }
+  # aws_security_group.alb will be updated in-place
+  # (imported from "sg-0afb251298ff5b3bf")
+  ~ resource "aws_security_group" "alb" {
+        arn                    = "arn:aws:ec2:ap-south-1:463605761271:security-group/sg-0afb251298ff5b3bf"
+        description            = "Security group for CCCP Amazon Application Load Balancer"
+        egress                 = [
+            {
+                cidr_blocks      = [
+                    "0.0.0.0/0",
+                ]
+                description      = null
+                from_port        = 0
+                ipv6_cidr_blocks = []
+                prefix_list_ids  = []
+                protocol         = "-1"
+                security_groups  = []
+                self             = false
+                to_port          = 0
+            },
+        ]
+        id                     = "sg-0afb251298ff5b3bf"
+        ingress                = [
+            {
+                cidr_blocks      = [
+                    "0.0.0.0/0",
+                ]
+                description      = null
+                from_port        = 80
+                ipv6_cidr_blocks = []
+                prefix_list_ids  = []
+                protocol         = "tcp"
+                security_groups  = []
+                self             = false
+                to_port          = 80
+            },
+        ]
+        name                   = "CCCP-Amazon-ALB-SG"
+        name_prefix            = null
+        owner_id               = "463605761271"
+      + revoke_rules_on_delete = false
+      ~ tags                   = {
+          + "Environment" = "production"
+          + "ManagedBy"   = "Terraform"
+          + "Name"        = "CCCP-Amazon-ALB-SG"
+          + "Owner"       = "DevOps-Team"
+          + "Project"     = "CCCP-Amazon"
+          + "Terraform"   = "true"
+        }
+      ~ tags_all               = {
+          + "Environment" = "production"
+          + "ManagedBy"   = "Terraform"
+          + "Name"        = "CCCP-Amazon-ALB-SG"
+          + "Owner"       = "DevOps-Team"
+          + "Project"     = "CCCP-Amazon"
+          + "Terraform"   = "true"
+        }
+        vpc_id                 = "vpc-0917e9782a133e9df"
+    }
+  # aws_security_group.ecs will be updated in-place
+  # (imported from "sg-02d3fa43801dbce95")
+  ~ resource "aws_security_group" "ecs" {
+        arn                    = "arn:aws:ec2:ap-south-1:463605761271:security-group/sg-02d3fa43801dbce95"
+        description            = "Security group for CCCP Amazon ECS services"
+        egress                 = [
+            {
+                cidr_blocks      = [
+                    "0.0.0.0/0",
+                ]
+                description      = null
+                from_port        = 0
+                ipv6_cidr_blocks = []
+                prefix_list_ids  = []
+                protocol         = "-1"
+                security_groups  = []
+                self             = false
+                to_port          = 0
+            },
+        ]
+        id                     = "sg-02d3fa43801dbce95"
+        ingress                = [
+            {
+                cidr_blocks      = []
+                description      = null
+                from_port        = 5000
+                ipv6_cidr_blocks = []
+                prefix_list_ids  = []
+                protocol         = "tcp"
+                security_groups  = [
+                    "sg-0afb251298ff5b3bf",
+                ]
+                self             = false
+                to_port          = 5000
+            },
+            {
+                cidr_blocks      = []
+                description      = null
+                from_port        = 80
+                ipv6_cidr_blocks = []
+                prefix_list_ids  = []
+                protocol         = "tcp"
+                security_groups  = [
+                    "sg-0afb251298ff5b3bf",
+                ]
+                self             = false
+                to_port          = 80
+            },
+        ]
+        name                   = "CCCP-Amazon-ECS-SG"
+        name_prefix            = null
+        owner_id               = "463605761271"
+      + revoke_rules_on_delete = false
+      ~ tags                   = {
+          + "Environment" = "production"
+          + "ManagedBy"   = "Terraform"
+          + "Name"        = "CCCP-Amazon-ECS-SG"
+          + "Owner"       = "DevOps-Team"
+          + "Project"     = "CCCP-Amazon"
+          + "Terraform"   = "true"
+        }
+      ~ tags_all               = {
+          + "Environment" = "production"
+          + "ManagedBy"   = "Terraform"
+          + "Name"        = "CCCP-Amazon-ECS-SG"
+          + "Owner"       = "DevOps-Team"
+          + "Project"     = "CCCP-Amazon"
+          + "Terraform"   = "true"
+        }
+        vpc_id                 = "vpc-0917e9782a133e9df"
+    }
+  # aws_security_group.rds will be updated in-place
+  # (imported from "sg-00ff9c29d6730199b")
+  ~ resource "aws_security_group" "rds" {
+        arn                    = "arn:aws:ec2:ap-south-1:463605761271:security-group/sg-00ff9c29d6730199b"
+        description            = "Created by RDS management console"
+        egress                 = [
+            {
+                cidr_blocks      = [
+                    "0.0.0.0/0",
+                ]
+                description      = null
+                from_port        = 0
+                ipv6_cidr_blocks = []
+                prefix_list_ids  = []
+                protocol         = "-1"
+                security_groups  = []
+                self             = false
+                to_port          = 0
+            },
+        ]
+        id                     = "sg-00ff9c29d6730199b"
+        ingress                = [
+            {
+                cidr_blocks      = []
+                description      = null
+                from_port        = 3306
+                ipv6_cidr_blocks = []
+                prefix_list_ids  = []
+                protocol         = "tcp"
+                security_groups  = [
+                    "sg-02d3fa43801dbce95",
+                ]
+                self             = false
+                to_port          = 3306
+            },
+        ]
+        name                   = "CCCP-Amazon-RDS-SG"
+        name_prefix            = null
+        owner_id               = "463605761271"
+      + revoke_rules_on_delete = false
+      ~ tags                   = {
+          + "Environment" = "production"
+          + "ManagedBy"   = "Terraform"
+          + "Name"        = "CCCP-Amazon-RDS-SG"
+          + "Owner"       = "DevOps-Team"
+          + "Project"     = "CCCP-Amazon"
+          + "Terraform"   = "true"
+        }
+      ~ tags_all               = {
+          + "Environment" = "production"
+          + "ManagedBy"   = "Terraform"
+          + "Name"        = "CCCP-Amazon-RDS-SG"
+          + "Owner"       = "DevOps-Team"
+          + "Project"     = "CCCP-Amazon"
+          + "Terraform"   = "true"
+        }
+        vpc_id                 = "vpc-0917e9782a133e9df"
+    }
+  # aws_subnet.private_1 will be updated in-place
+  # (imported from "subnet-038a7dc18476ef1f3")
+  ~ resource "aws_subnet" "private_1" {
+        arn                                            = "arn:aws:ec2:ap-south-1:463605761271:subnet/subnet-038a7dc18476ef1f3"
+        assign_ipv6_address_on_creation                = false
+        availability_zone                              = "ap-south-1a"
+        availability_zone_id                           = "aps1-az1"
+        cidr_block                                     = "10.0.128.0/20"
+        customer_owned_ipv4_pool                       = null
+        enable_dns64                                   = false
+        enable_lni_at_device_index                     = 0
+        enable_resource_name_dns_a_record_on_launch    = false
+        enable_resource_name_dns_aaaa_record_on_launch = false
+        id                                             = "subnet-038a7dc18476ef1f3"
+        ipv6_cidr_block                                = null
+        ipv6_cidr_block_association_id                 = null
+        ipv6_native                                    = false
+        map_customer_owned_ip_on_launch                = false
+        map_public_ip_on_launch                        = false
+        outpost_arn                                    = null
+        owner_id                                       = "463605761271"
+        private_dns_hostname_type_on_launch            = "ip-name"
+      ~ tags                                           = {
+          + "Environment" = "production"
+          + "ManagedBy"   = "Terraform"
+            "Name"        = "CCCP-Amazon-VPC-subnet-private1-ap-south-1a"
+          + "Owner"       = "DevOps-Team"
+          + "Project"     = "CCCP-Amazon"
+          + "Terraform"   = "true"
+          + "Type"        = "Private"
+        }
+      ~ tags_all                                       = {
+          + "Environment" = "production"
+          + "ManagedBy"   = "Terraform"
+            "Name"        = "CCCP-Amazon-VPC-subnet-private1-ap-south-1a"
+          + "Owner"       = "DevOps-Team"
+          + "Project"     = "CCCP-Amazon"
+          + "Terraform"   = "true"
+          + "Type"        = "Private"
+        }
+        vpc_id                                         = "vpc-0917e9782a133e9df"
+    }
+  # aws_subnet.private_2 will be updated in-place
+  # (imported from "subnet-01d11e8635473215c")
+  ~ resource "aws_subnet" "private_2" {
+        arn                                            = "arn:aws:ec2:ap-south-1:463605761271:subnet/subnet-01d11e8635473215c"
+        assign_ipv6_address_on_creation                = false
+        availability_zone                              = "ap-south-1b"
+        availability_zone_id                           = "aps1-az3"
+        cidr_block                                     = "10.0.144.0/20"
+        customer_owned_ipv4_pool                       = null
+        enable_dns64                                   = false
+        enable_lni_at_device_index                     = 0
+        enable_resource_name_dns_a_record_on_launch    = false
+        enable_resource_name_dns_aaaa_record_on_launch = false
+        id                                             = "subnet-01d11e8635473215c"
+        ipv6_cidr_block                                = null
+        ipv6_cidr_block_association_id                 = null
+        ipv6_native                                    = false
+        map_customer_owned_ip_on_launch                = false
+        map_public_ip_on_launch                        = false
+        outpost_arn                                    = null
+        owner_id                                       = "463605761271"
+        private_dns_hostname_type_on_launch            = "ip-name"
+      ~ tags                                           = {
+          + "Environment" = "production"
+          + "ManagedBy"   = "Terraform"
+            "Name"        = "CCCP-Amazon-VPC-subnet-private2-ap-south-1b"
+          + "Owner"       = "DevOps-Team"
+          + "Project"     = "CCCP-Amazon"
+          + "Terraform"   = "true"
+          + "Type"        = "Private"
+        }
+      ~ tags_all                                       = {
+          + "Environment" = "production"
+          + "ManagedBy"   = "Terraform"
+            "Name"        = "CCCP-Amazon-VPC-subnet-private2-ap-south-1b"
+          + "Owner"       = "DevOps-Team"
+          + "Project"     = "CCCP-Amazon"
+          + "Terraform"   = "true"
+          + "Type"        = "Private"
+        }
+        vpc_id                                         = "vpc-0917e9782a133e9df"
+    }
+  # aws_subnet.public_1 will be updated in-place
+  # (imported from "subnet-0edf212ff0ecede80")
+  ~ resource "aws_subnet" "public_1" {
+        arn                                            = "arn:aws:ec2:ap-south-1:463605761271:subnet/subnet-0edf212ff0ecede80"
+        assign_ipv6_address_on_creation                = false
+        availability_zone                              = "ap-south-1a"
+        availability_zone_id                           = "aps1-az1"
+        cidr_block                                     = "10.0.0.0/20"
+        customer_owned_ipv4_pool                       = null
+        enable_dns64                                   = false
+        enable_lni_at_device_index                     = 0
+        enable_resource_name_dns_a_record_on_launch    = false
+        enable_resource_name_dns_aaaa_record_on_launch = false
+        id                                             = "subnet-0edf212ff0ecede80"
+        ipv6_cidr_block                                = null
+        ipv6_cidr_block_association_id                 = null
+        ipv6_native                                    = false
+        map_customer_owned_ip_on_launch                = false
+        map_public_ip_on_launch                        = false
+        outpost_arn                                    = null
+        owner_id                                       = "463605761271"
+        private_dns_hostname_type_on_launch            = "ip-name"
+      ~ tags                                           = {
+          + "Environment" = "production"
+          + "ManagedBy"   = "Terraform"
+            "Name"        = "CCCP-Amazon-VPC-subnet-public1-ap-south-1a"
+          + "Owner"       = "DevOps-Team"
+          + "Project"     = "CCCP-Amazon"
+          + "Terraform"   = "true"
+          + "Type"        = "Public"
+        }
+      ~ tags_all                                       = {
+          + "Environment" = "production"
+          + "ManagedBy"   = "Terraform"
+            "Name"        = "CCCP-Amazon-VPC-subnet-public1-ap-south-1a"
+          + "Owner"       = "DevOps-Team"
+          + "Project"     = "CCCP-Amazon"
+          + "Terraform"   = "true"
+          + "Type"        = "Public"
+        }
+        vpc_id                                         = "vpc-0917e9782a133e9df"
+    }
+  # aws_subnet.public_2 will be updated in-place
+  # (imported from "subnet-01bbd4a84d9636351")
+  ~ resource "aws_subnet" "public_2" {
+        arn                                            = "arn:aws:ec2:ap-south-1:463605761271:subnet/subnet-01bbd4a84d9636351"
+        assign_ipv6_address_on_creation                = false
+        availability_zone                              = "ap-south-1b"
+        availability_zone_id                           = "aps1-az3"
+        cidr_block                                     = "10.0.16.0/20"
+        customer_owned_ipv4_pool                       = null
+        enable_dns64                                   = false
+        enable_lni_at_device_index                     = 0
+        enable_resource_name_dns_a_record_on_launch    = false
+        enable_resource_name_dns_aaaa_record_on_launch = false
+        id                                             = "subnet-01bbd4a84d9636351"
+        ipv6_cidr_block                                = null
+        ipv6_cidr_block_association_id                 = null
+        ipv6_native                                    = false
+        map_customer_owned_ip_on_launch                = false
+        map_public_ip_on_launch                        = false
+        outpost_arn                                    = null
+        owner_id                                       = "463605761271"
+        private_dns_hostname_type_on_launch            = "ip-name"
+      ~ tags                                           = {
+          + "Environment" = "production"
+          + "ManagedBy"   = "Terraform"
+            "Name"        = "CCCP-Amazon-VPC-subnet-public2-ap-south-1b"
+          + "Owner"       = "DevOps-Team"
+          + "Project"     = "CCCP-Amazon"
+          + "Terraform"   = "true"
+          + "Type"        = "Public"
+        }
+      ~ tags_all                                       = {
+          + "Environment" = "production"
+          + "ManagedBy"   = "Terraform"
+            "Name"        = "CCCP-Amazon-VPC-subnet-public2-ap-south-1b"
+          + "Owner"       = "DevOps-Team"
+          + "Project"     = "CCCP-Amazon"
+          + "Terraform"   = "true"
+          + "Type"        = "Public"
+        }
+        vpc_id                                         = "vpc-0917e9782a133e9df"
+    }
+  # aws_vpc.main will be updated in-place
+  # (imported from "vpc-0917e9782a133e9df")
+  ~ resource "aws_vpc" "main" {
+        arn                                  = "arn:aws:ec2:ap-south-1:463605761271:vpc/vpc-0917e9782a133e9df"
+        assign_generated_ipv6_cidr_block     = false
+        cidr_block                           = "10.0.0.0/16"
+        default_network_acl_id               = "acl-0758879671c7510fc"
+        default_route_table_id               = "rtb-094da4d9d142d6936"
+        default_security_group_id            = "sg-035d741686b00527b"
+        dhcp_options_id                      = "dopt-0c052beb5d7884ba6"
+        enable_dns_hostnames                 = true
+        enable_dns_support                   = true
+        enable_network_address_usage_metrics = false
+        id                                   = "vpc-0917e9782a133e9df"
+        instance_tenancy                     = "default"
+        ipv6_association_id                  = null
+        ipv6_cidr_block                      = null
+        ipv6_cidr_block_network_border_group = null
+        ipv6_ipam_pool_id                    = null
+        ipv6_netmask_length                  = 0
+        main_route_table_id                  = "rtb-094da4d9d142d6936"
+        owner_id                             = "463605761271"
+      ~ tags                                 = {
+          + "Environment" = "production"
+          + "ManagedBy"   = "Terraform"
+            "Name"        = "CCCP-Amazon-VPC-vpc"
+          + "Owner"       = "DevOps-Team"
+          + "Project"     = "CCCP-Amazon"
+          + "Terraform"   = "true"
+        }
+      ~ tags_all                             = {
+          + "Environment" = "production"
+          + "ManagedBy"   = "Terraform"
+            "Name"        = "CCCP-Amazon-VPC-vpc"
+          + "Owner"       = "DevOps-Team"
+          + "Project"     = "CCCP-Amazon"
+          + "Terraform"   = "true"
+        }
+    }
+  # aws_vpc_endpoint.s3 will be updated in-place
+  # (imported from "vpce-0abbbe58c2b1995ab")
+  ~ resource "aws_vpc_endpoint" "s3" {
+        arn                        = "arn:aws:ec2:ap-south-1:463605761271:vpc-endpoint/vpce-0abbbe58c2b1995ab"
+        cidr_blocks                = [
+            "52.219.156.0/22",
+            "52.219.160.0/23",
+            "52.219.62.0/23",
+            "3.5.212.0/23",
+            "3.5.208.0/22",
+            "16.12.3.0/24",
+            "16.12.40.0/23",
+            "52.219.64.0/22",
+            "16.12.36.0/22",
+        ]
+        dns_entry                  = []
+        id                         = "vpce-0abbbe58c2b1995ab"
+        ip_address_type            = "ipv4"
+        network_interface_ids      = []
+        owner_id                   = "463605761271"
+        policy                     = jsonencode(
+            {
+                Statement = [
+                    {
+                        Action    = "*"
+                        Effect    = "Allow"
+                        Principal = "*"
+                        Resource  = "*"
+                    },
+                ]
+                Version   = "2008-10-17"
+            }
+        )
+        prefix_list_id             = "pl-78a54011"
+        private_dns_enabled        = false
+        requester_managed          = false
+        resource_configuration_arn = null
+        route_table_ids            = [
+            "rtb-06ea7d098c83887d1",
+            "rtb-0fb72b61ca5b909f6",
+        ]
+        security_group_ids         = []
+        service_name               = "com.amazonaws.ap-south-1.s3"
+        service_network_arn        = null
+        service_region             = "ap-south-1"
+        state                      = "available"
+        subnet_ids                 = []
+      ~ tags                       = {
+          + "Environment" = "production"
+          + "ManagedBy"   = "Terraform"
+            "Name"        = "CCCP-Amazon-VPC-vpce-s3"
+          + "Owner"       = "DevOps-Team"
+          + "Project"     = "CCCP-Amazon"
+          + "Terraform"   = "true"
+        }
+      ~ tags_all                   = {
+          + "Environment" = "production"
+          + "ManagedBy"   = "Terraform"
+            "Name"        = "CCCP-Amazon-VPC-vpce-s3"
+          + "Owner"       = "DevOps-Team"
+          + "Project"     = "CCCP-Amazon"
+          + "Terraform"   = "true"
+        }
+        vpc_endpoint_type          = "Gateway"
+        vpc_id                     = "vpc-0917e9782a133e9df"
+        dns_options {
+            dns_record_ip_type                             = "service-defined"
+            private_dns_only_for_inbound_resolver_endpoint = false
+        }
+    }
+  # aws_vpc_security_group_egress_rule.alb_all will be created
+  + resource "aws_vpc_security_group_egress_rule" "alb_all" {
+      + arn                    = (known after apply)
+      + cidr_ipv4              = "0.0.0.0/0"
+      + description            = "Allow all outbound traffic"
+      + id                     = (known after apply)
+      + ip_protocol            = "-1"
+      + security_group_id      = "sg-0afb251298ff5b3bf"
+      + security_group_rule_id = (known after apply)
+      + tags                   = {
+          + "Name" = "allow-all-outbound"
+        }
+      + tags_all               = {
+          + "Environment" = "production"
+          + "ManagedBy"   = "Terraform"
+          + "Name"        = "allow-all-outbound"
+          + "Owner"       = "DevOps-Team"
+          + "Project"     = "CCCP-Amazon"
+        }
+    }
+  # aws_vpc_security_group_egress_rule.ecs_all will be created
+  + resource "aws_vpc_security_group_egress_rule" "ecs_all" {
+      + arn                    = (known after apply)
+      + cidr_ipv4              = "0.0.0.0/0"
+      + description            = "Allow all outbound traffic"
+      + id                     = (known after apply)
+      + ip_protocol            = "-1"
+      + security_group_id      = "sg-02d3fa43801dbce95"
+      + security_group_rule_id = (known after apply)
+      + tags                   = {
+          + "Name" = "allow-all-outbound"
+        }
+      + tags_all               = {
+          + "Environment" = "production"
+          + "ManagedBy"   = "Terraform"
+          + "Name"        = "allow-all-outbound"
+          + "Owner"       = "DevOps-Team"
+          + "Project"     = "CCCP-Amazon"
+        }
+    }
+  # aws_vpc_security_group_egress_rule.rds_all will be created
+  + resource "aws_vpc_security_group_egress_rule" "rds_all" {
+      + arn                    = (known after apply)
+      + cidr_ipv4              = "0.0.0.0/0"
+      + description            = "Allow all outbound traffic"
+      + id                     = (known after apply)
+      + ip_protocol            = "-1"
+      + security_group_id      = "sg-00ff9c29d6730199b"
+      + security_group_rule_id = (known after apply)
+      + tags                   = {
+          + "Name" = "allow-all-outbound"
+        }
+      + tags_all               = {
+          + "Environment" = "production"
+          + "ManagedBy"   = "Terraform"
+          + "Name"        = "allow-all-outbound"
+          + "Owner"       = "DevOps-Team"
+          + "Project"     = "CCCP-Amazon"
+        }
+    }
+  # aws_vpc_security_group_ingress_rule.alb_http will be created
+  + resource "aws_vpc_security_group_ingress_rule" "alb_http" {
+      + arn                    = (known after apply)
+      + cidr_ipv4              = "0.0.0.0/0"
+      + description            = "Allow HTTP traffic from internet"
+      + from_port              = 80
+      + id                     = (known after apply)
+      + ip_protocol            = "tcp"
+      + security_group_id      = "sg-0afb251298ff5b3bf"
+      + security_group_rule_id = (known after apply)
+      + tags                   = {
+          + "Name" = "allow-http-from-internet"
+        }
+      + tags_all               = {
+          + "Environment" = "production"
+          + "ManagedBy"   = "Terraform"
+          + "Name"        = "allow-http-from-internet"
+          + "Owner"       = "DevOps-Team"
+          + "Project"     = "CCCP-Amazon"
+        }
+      + to_port                = 80
+    }
+  # aws_vpc_security_group_ingress_rule.ecs_backend_from_alb will be created
+  + resource "aws_vpc_security_group_ingress_rule" "ecs_backend_from_alb" {
+      + arn                          = (known after apply)
+      + description                  = "Allow backend traffic from ALB"
+      + from_port                    = 5000
+      + id                           = (known after apply)
+      + ip_protocol                  = "tcp"
+      + referenced_security_group_id = "sg-0afb251298ff5b3bf"
+      + security_group_id            = "sg-02d3fa43801dbce95"
+      + security_group_rule_id       = (known after apply)
+      + tags                         = {
+          + "Name" = "allow-backend-from-alb"
+        }
+      + tags_all                     = {
+          + "Environment" = "production"
+          + "ManagedBy"   = "Terraform"
+          + "Name"        = "allow-backend-from-alb"
+          + "Owner"       = "DevOps-Team"
+          + "Project"     = "CCCP-Amazon"
+        }
+      + to_port                      = 5000
+    }
+  # aws_vpc_security_group_ingress_rule.ecs_http_from_alb will be created
+  + resource "aws_vpc_security_group_ingress_rule" "ecs_http_from_alb" {
+      + arn                          = (known after apply)
+      + description                  = "Allow HTTP traffic from ALB to frontend"
+      + from_port                    = 80
+      + id                           = (known after apply)
+      + ip_protocol                  = "tcp"
+      + referenced_security_group_id = "sg-0afb251298ff5b3bf"
+      + security_group_id            = "sg-02d3fa43801dbce95"
+      + security_group_rule_id       = (known after apply)
+      + tags                         = {
+          + "Name" = "allow-http-from-alb"
+        }
+      + tags_all                     = {
+          + "Environment" = "production"
+          + "ManagedBy"   = "Terraform"
+          + "Name"        = "allow-http-from-alb"
+          + "Owner"       = "DevOps-Team"
+          + "Project"     = "CCCP-Amazon"
+        }
+      + to_port                      = 80
+    }
+  # aws_vpc_security_group_ingress_rule.rds_mysql_from_ecs will be created
+  + resource "aws_vpc_security_group_ingress_rule" "rds_mysql_from_ecs" {
+      + arn                          = (known after apply)
+      + description                  = "Allow MySQL traffic from ECS"
+      + from_port                    = 3306
+      + id                           = (known after apply)
+      + ip_protocol                  = "tcp"
+      + referenced_security_group_id = "sg-02d3fa43801dbce95"
+      + security_group_id            = "sg-00ff9c29d6730199b"
+      + security_group_rule_id       = (known after apply)
+      + tags                         = {
+          + "Name" = "allow-mysql-from-ecs"
+        }
+      + tags_all                     = {
+          + "Environment" = "production"
+          + "ManagedBy"   = "Terraform"
+          + "Name"        = "allow-mysql-from-ecs"
+          + "Owner"       = "DevOps-Team"
+          + "Project"     = "CCCP-Amazon"
+        }
+      + to_port                      = 3306
+    }
+Plan: 38 to import, 8 to add, 32 to change, 0 to destroy.
+Changes to Outputs:
+  + alb_arn                       = "arn:aws:elasticloadbalancing:ap-south-1:463605761271:loadbalancer/app/CCCP-Amazon-ALB/58852597e80a73bc"
+  + alb_dns_name                  = "CCCP-Amazon-ALB-775750234.ap-south-1.elb.amazonaws.com"
+  + aws_account_id                = "463605761271"
+  + aws_region                    = "ap-south-1"
+  + cloudwatch_log_group_backend  = "/ecs/cccp-amazon-server"
+  + cloudwatch_log_group_frontend = "/ecs/cccp-amazon-client"
+  + ecr_backend_repository_url    = "463605761271.dkr.ecr.ap-south-1.amazonaws.com/cccp-amazon-server"
+  + ecr_frontend_repository_url   = "463605761271.dkr.ecr.ap-south-1.amazonaws.com/cccp-amazon-client"
+  + ecs_cluster_arn               = "arn:aws:ecs:ap-south-1:463605761271:cluster/CCCP-Amazon-Cluster"
+  + ecs_cluster_name              = "CCCP-Amazon-Cluster"
+  + ecs_task_execution_role_arn   = "arn:aws:iam::463605761271:role/CCCP-Amazon-ECS-TaskExecutionRole"
+  + github_actions_role_arn       = "arn:aws:iam::463605761271:role/CCCP-Amazon-GitHubActions-Role"
+  + private_subnet_ids            = [
+      + "subnet-038a7dc18476ef1f3",
+      + "subnet-01d11e8635473215c",
+    ]
+  + public_subnet_ids             = [
+      + "subnet-0edf212ff0ecede80",
+      + "subnet-01bbd4a84d9636351",
+    ]
+  + rds_address                   = "cccp-amazon-mysql.cx2oka4gy0af.ap-south-1.rds.amazonaws.com"
+  + rds_endpoint                  = "cccp-amazon-mysql.cx2oka4gy0af.ap-south-1.rds.amazonaws.com:3306"
+  + vpc_id                        = "vpc-0917e9782a133e9df"
+─────────────────────────────────────────────────────────
+Note: You didn't use the -out option to save this plan,
+so Terraform can't guarantee to take exactly these
+actions if you run "terraform apply" now.
+
+Exit Code: 0

@@ -1,0 +1,204 @@
+# ============================================
+# Terraform S3 Backend Configuration (EXAMPLE)
+# ============================================
+# This file shows how to configure S3 backend for remote state storage
+# 
+# INSTRUCTIONS:
+# 1. First, create the S3 bucket using backend-bootstrap/ (see below)
+# 2. After bucket is created, uncomment the backend block in versions.tf
+# 3. Run: terraform init -migrate-state
+# 4. Confirm the migration when prompted
+#
+# DO NOT USE THIS FILE DIRECTLY - It's for reference only
+
+# ============================================
+# Backend Configuration to Add to versions.tf
+# ============================================
+
+# Uncomment and add this block to versions.tf after S3 bucket is created:
+/*
+terraform {
+  backend "s3" {
+    bucket         = "cccp-amazon-terraform-state-463605761271"
+    key            = "prod/terraform.tfstate"
+    region         = "ap-south-1"
+    encrypt        = true
+    
+    # S3 native state locking (recommended)
+    use_lockfile   = true
+  }
+}
+*/
+
+# ============================================
+# S3 Bucket Bootstrap Configuration
+# ============================================
+# Create a separate directory: backend-bootstrap/
+# Place this configuration there to create the S3 bucket
+
+/*
+# File: backend-bootstrap/main.tf
+
+terraform {
+  required_version = ">= 1.9.0"
+  required_providers {
+    aws = {
+      source  = "hashicorp/aws"
+      version = "~> 5.80"
+    }
+  }
+}
+
+provider "aws" {
+  region = "ap-south-1"
+  
+  default_tags {
+    tags = {
+      Project     = "CCCP-Amazon"
+      ManagedBy   = "Terraform"
+      Purpose     = "Terraform State Storage"
+    }
+  }
+}
+
+# S3 Bucket for Terraform State
+resource "aws_s3_bucket" "terraform_state" {
+  bucket = "cccp-amazon-terraform-state-463605761271"
+  
+  tags = {
+    Name        = "CCCP-Amazon Terraform State"
+    Environment = "production"
+  }
+  
+  lifecycle {
+    prevent_destroy = true
+  }
+}
+
+# Enable Versioning (Critical for State Recovery)
+resource "aws_s3_bucket_versioning" "terraform_state" {
+  bucket = aws_s3_bucket.terraform_state.id
+  
+  versioning_configuration {
+    status = "Enabled"
+  }
+}
+
+# Server-Side Encryption
+resource "aws_s3_bucket_server_side_encryption_configuration" "terraform_state" {
+  bucket = aws_s3_bucket.terraform_state.id
+
+  rule {
+    apply_server_side_encryption_by_default {
+      sse_algorithm = "AES256"
+    }
+  }
+}
+
+# Block Public Access (Critical for Security)
+resource "aws_s3_bucket_public_access_block" "terraform_state" {
+  bucket = aws_s3_bucket.terraform_state.id
+
+  block_public_acls       = true
+  block_public_policy     = true
+  ignore_public_acls      = true
+  restrict_public_buckets = true
+}
+
+# Lifecycle Policy (Optional - Keep versions for 90 days)
+resource "aws_s3_bucket_lifecycle_configuration" "terraform_state" {
+  bucket = aws_s3_bucket.terraform_state.id
+
+  rule {
+    id     = "expire-old-versions"
+    status = "Enabled"
+
+    noncurrent_version_expiration {
+      noncurrent_days = 90
+    }
+  }
+}
+
+# Output the bucket name
+output "bucket_name" {
+  description = "S3 bucket name for Terraform state"
+  value       = aws_s3_bucket.terraform_state.id
+}
+
+output "bucket_arn" {
+  description = "S3 bucket ARN"
+  value       = aws_s3_bucket.terraform_state.arn
+}
+*/
+
+# ============================================
+# Steps to Set Up S3 Backend
+# ============================================
+
+# Step 1: Create the backend-bootstrap directory
+#   mkdir backend-bootstrap
+#   cd backend-bootstrap
+
+# Step 2: Create main.tf with the configuration above (without comments)
+#   Copy the configuration between the /* */ markers
+
+# Step 3: Initialize and apply the bootstrap
+#   terraform init
+#   terraform apply
+
+# Step 4: Return to main terraform directory
+#   cd ..
+
+# Step 5: Uncomment the backend block in versions.tf
+
+# Step 6: Migrate state to S3
+#   terraform init -migrate-state
+
+# Step 7: Verify state is in S3
+#   aws s3 ls s3://cccp-amazon-terraform-state-463605761271/prod/
+
+# ============================================
+# Backup Procedure Before Migration
+# ============================================
+
+# ALWAYS backup local state before migrating:
+#   cp terraform.tfstate terraform.tfstate.backup-$(date +%Y%m%d-%H%M%S)
+#   cp terraform.tfstate.backup terraform.tfstate.backup.backup-$(date +%Y%m%d-%H%M%S)
+
+# Verify backups exist:
+#   ls -lh terraform.tfstate*
+
+# ============================================
+# Rollback Procedure (If Needed)
+# ============================================
+
+# If migration fails or needs to be reversed:
+
+# Step 1: Comment out the backend block in versions.tf
+
+# Step 2: Remove backend configuration
+#   rm -rf .terraform/terraform.tfstate
+
+# Step 3: Restore local state
+#   cp terraform.tfstate.backup-YYYYMMDD-HHMMSS terraform.tfstate
+
+# Step 4: Re-initialize with local backend
+#   terraform init -reconfigure
+
+# ============================================
+# State Locking with S3
+# ============================================
+
+# Modern Approach (Recommended - S3 Native):
+#   use_lockfile = true
+#   - Built into S3
+#   - No DynamoDB needed
+#   - Simpler setup
+
+# Legacy Approach (DynamoDB):
+#   dynamodb_table = "cccp-amazon-terraform-locks"
+#   - Requires separate DynamoDB table
+#   - More complex setup
+#   - Used in older setups
+
+# We recommend the S3 native locking (use_lockfile = true)

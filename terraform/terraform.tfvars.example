@@ -1,0 +1,40 @@
+# ============================================
+# Example Terraform Variables File
+# ============================================
+# Copy this file to terraform.tfvars and fill in your values
+# DO NOT commit terraform.tfvars to git (it's in .gitignore)
+
+# AWS Configuration
+aws_region     = "ap-south-1"
+aws_account_id = "463605761271"
+environment    = "production"
+project_name   = "CCCP-Amazon"
+
+# Database Configuration
+# IMPORTANT: Set db_password in terraform.tfvars or via environment variable
+# db_password = "your-secure-password-here"
+db_name                     = "cccp_amazon"
+db_username                 = "cccp_admin"
+db_instance_class           = "db.t4g.micro"
+db_allocated_storage        = 20
+db_max_allocated_storage    = 1000
+db_backup_retention_period  = 1
+
+# ECS Configuration (0 = scaled down)
+ecs_frontend_desired_count = 0
+ecs_backend_desired_count  = 0
+
+# GitHub OIDC Configuration
+github_org    = "Yogeshwar312205@195626097"
+github_repo   = "CCCP_Amazon@1401499902"
+github_branch = "main"
+
+# CloudWatch Configuration
+log_retention_days = 7
+
+# Common Tags
+common_tags = {
+  Project   = "CCCP-Amazon"
+  ManagedBy = "Terraform"
+  Owner     = "DevOps-Team"
+}
