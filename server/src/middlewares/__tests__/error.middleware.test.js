@@ -30,13 +30,21 @@ describe('Error Middleware', () => {
     errorHandler(error, req, res, next);
 
     expect(res.status).toHaveBeenCalledWith(404);
-    expect(res.json).toHaveBeenCalledWith({
-      success: false,
-      message: 'Not found',
-      error: {
-        code: 'NOT_FOUND',
-      },
-    });
+    
+    // Verify response structure (stack trace included in non-production)
+    expect(res.json).toHaveBeenCalledWith(
+      expect.objectContaining({
+        success: false,
+        message: 'Not found',
+        error: expect.objectContaining({
+          code: 'NOT_FOUND',
+        }),
+      })
+    );
+    
+    // Verify stack trace is included (NODE_ENV=test, not production)
+    const jsonCall = res.json.mock.calls[0][0];
+    expect(jsonCall.error.stack).toBeDefined();
   });
 
   it('should default to 500 status code', () => {
@@ -45,13 +53,20 @@ describe('Error Middleware', () => {
     errorHandler(error, req, res, next);
 
     expect(res.status).toHaveBeenCalledWith(500);
-    expect(res.json).toHaveBeenCalledWith({
-      success: false,
-      message: 'Something went wrong',
-      error: {
-        code: 'INTERNAL_SERVER_ERROR',
-      },
-    });
+    
+    expect(res.json).toHaveBeenCalledWith(
+      expect.objectContaining({
+        success: false,
+        message: 'Something went wrong',
+        error: expect.objectContaining({
+          code: 'INTERNAL_SERVER_ERROR',
+        }),
+      })
+    );
+    
+    // Stack trace included in non-production
+    const jsonCall = res.json.mock.calls[0][0];
+    expect(jsonCall.error.stack).toBeDefined();
   });
 
   it('should include stack trace in non-production environment', () => {
@@ -95,13 +110,17 @@ describe('Error Middleware', () => {
 
     errorHandler(error, req, res, next);
 
-    expect(res.json).toHaveBeenCalledWith({
-      success: false,
-      message: 'Generic error',
-      error: {
-        code: 'INTERNAL_SERVER_ERROR',
-      },
-    });
+    expect(res.status).toHaveBeenCalledWith(400);
+    
+    expect(res.json).toHaveBeenCalledWith(
+      expect.objectContaining({
+        success: false,
+        message: 'Generic error',
+        error: expect.objectContaining({
+          code: 'INTERNAL_SERVER_ERROR',
+        }),
+      })
+    );
   });
 
   it('should handle errors with custom properties', () => {

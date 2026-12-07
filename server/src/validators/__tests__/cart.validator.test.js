@@ -1,4 +1,4 @@
-const { addToCartSchema, updateCartQuantitySchema } = require('../cart.validator');
+const { addToCartSchema, updateCartItemSchema } = require('../cart.validator');
 
 describe('Cart Validators', () => {
   describe('addToCartSchema', () => {
@@ -64,58 +64,91 @@ describe('Cart Validators', () => {
     });
   });
 
-  describe('updateCartQuantitySchema', () => {
+  describe('updateCartItemSchema', () => {
     it('should validate correct quantity update', () => {
       const validData = {
+        params: {
+          id: '1',
+        },
         body: {
           quantity: 5,
         },
       };
 
-      const result = updateCartQuantitySchema.safeParse(validData);
+      const result = updateCartItemSchema.safeParse(validData);
       expect(result.success).toBe(true);
     });
 
     it('should reject missing quantity', () => {
       const invalidData = {
+        params: {
+          id: '1',
+        },
         body: {},
       };
 
-      const result = updateCartQuantitySchema.safeParse(invalidData);
+      const result = updateCartItemSchema.safeParse(invalidData);
       expect(result.success).toBe(false);
     });
 
     it('should reject negative quantity', () => {
       const invalidData = {
+        params: {
+          id: '1',
+        },
         body: {
           quantity: -2,
         },
       };
 
-      const result = updateCartQuantitySchema.safeParse(invalidData);
+      const result = updateCartItemSchema.safeParse(invalidData);
       expect(result.success).toBe(false);
     });
 
     it('should reject zero quantity', () => {
       const invalidData = {
+        params: {
+          id: '1',
+        },
         body: {
           quantity: 0,
         },
       };
 
-      const result = updateCartQuantitySchema.safeParse(invalidData);
+      const result = updateCartItemSchema.safeParse(invalidData);
       expect(result.success).toBe(false);
     });
 
     it('should accept large quantities', () => {
       const validData = {
+        params: {
+          id: '1',
+        },
         body: {
           quantity: 100,
         },
       };
 
-      const result = updateCartQuantitySchema.safeParse(validData);
+      const result = updateCartItemSchema.safeParse(validData);
       expect(result.success).toBe(true);
+    });
+
+    it('should transform string ID to integer', () => {
+      const validData = {
+        params: {
+          id: '42',
+        },
+        body: {
+          quantity: 5,
+        },
+      };
+
+      const result = updateCartItemSchema.safeParse(validData);
+      expect(result.success).toBe(true);
+      if (result.success) {
+        expect(result.data.params.id).toBe(42);
+        expect(typeof result.data.params.id).toBe('number');
+      }
     });
   });
 });

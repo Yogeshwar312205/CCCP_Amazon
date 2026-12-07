@@ -15,4 +15,5 @@ module.exports = {
     '/coverage/',
     'server.js',
   ],
+  setupFilesAfterEnv: ['<rootDir>/jest.setup.js'],
 };
