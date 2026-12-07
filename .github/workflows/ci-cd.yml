@@ -60,6 +60,19 @@ jobs:
         working-directory: client
         run: npm run lint
 
+      - name: Frontend tests with coverage
+        working-directory: client
+        run: npm run test:coverage
+
+      - name: Verify frontend coverage report
+        working-directory: client
+        run: |
+          if [ ! -f coverage/lcov.info ]; then
+            echo "ERROR: Frontend coverage report not generated"
+            exit 1
+          fi
+          echo "Frontend coverage report generated successfully"
+
       - name: Frontend build
         working-directory: client
         run: npm run build
@@ -71,6 +84,19 @@ jobs:
       - name: Install backend dependencies
         working-directory: server
         run: npm ci
+
+      - name: Backend tests with coverage
+        working-directory: server
+        run: npm test
+
+      - name: Verify backend coverage report
+        working-directory: server
+        run: |
+          if [ ! -f coverage/lcov.info ]; then
+            echo "ERROR: Backend coverage report not generated"
+            exit 1
+          fi
+          echo "Backend coverage report generated successfully"
 
       - name: Backend production dependency audit
         working-directory: server
